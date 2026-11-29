@@ -1,20 +1,59 @@
 {
-  "etDate": "2026-11-27",
+  "etDate": "2026-11-28",
   "type": "comeback",
-  "player": { "name": "Stephon Castle", "team": "SAS" },
-  "hook": { "line1": "STEPHON CASTLE", "line2": "SPURS ERASE 16-POINT HOLE", "tag": "NBA CUP" },
-  "caption": "Down 54-38 at the half, the San Antonio Spurs stormed back behind Stephon Castle's 26 points and Victor Wembanyama's 25 and 16 to beat the Lakers 99-96 and knock Luka Dončić's team out of the NBA Cup.",
-  "storyLine": "SPURS COMEBACK KNOCKS LAKERS OUT",
+  "player": {
+    "name": "Matas Buzelis",
+    "team": "CHI"
+  },
+  "hook": {
+    "line1": "MATAS BUZELIS",
+    "line2": "BULLS RALLY FOR THE WIN",
+    "tag": "ONE-POINT THRILLER"
+  },
+  "caption": "Down 17 early and trailing entering the fourth, the Chicago Bulls stormed back as Matas Buzelis scored 22 points, hit the go-ahead finger-roll with 55.1 seconds left and blocked Aaron Nesmith's shot to beat the Indiana Pacers 108-107.",
+  "storyLine": "BUZELIS WINS IT FOR CHICAGO",
   "beats": [
-    { "kind": "text", "text": "SPURS DOWN 16 AT HALF", "caption": "The Los Angeles Lakers led the San Antonio Spurs 54-38 at halftime after a 27-14 first quarter." },
-    { "kind": "stat", "value": "30-14", "label": "SPURS THIRD QUARTER", "caption": "San Antonio outscored Los Angeles 30-14 in the third quarter, tying the game at 68 on a Keldon Johnson three." },
-    { "kind": "stat", "value": "26 PTS", "label": "STEPHON CASTLE", "caption": "Stephon Castle scored 26 points on 10-for-15 shooting, while Victor Wembanyama added 25 points and 16 rebounds." },
-    { "kind": "quarters", "caption": "The Spurs won the second half 61-42 and finished with a 99-96 victory over the Lakers." },
-    { "kind": "moment", "clock": "0:43", "score": "96-90", "text": "CASTLE HITS THE DAGGER THREE", "caption": "Stephon Castle's three-pointer with 43.4 seconds left put San Antonio up 96-90 and the Lakers never recovered." },
-    { "kind": "payoff", "text": "LAKERS ELIMINATED", "caption": "The win sends San Antonio into the NBA Cup knockout round, while Luka Dončić's 31 points were not enough for Los Angeles." }
+    {
+      "kind": "text",
+      "text": "BULLS DOWN 17 EARLY",
+      "caption": "The Indiana Pacers went on a 16-0 run in the first quarter and led the Chicago Bulls by 17 points."
+    },
+    {
+      "kind": "stat",
+      "value": "84-78",
+      "label": "PACERS LEAD AFTER THREE",
+      "caption": "Indiana still led 84-78 entering the fourth quarter, and Chicago had not led since early in the first quarter."
+    },
+    {
+      "kind": "stat",
+      "value": "22 PTS",
+      "label": "MATAS BUZELIS",
+      "caption": "Matas Buzelis scored 22 points, while Buddy Hield and Tre Jones each added 19 for Chicago."
+    },
+    {
+      "kind": "quarters",
+      "caption": "Chicago outscored Indiana 30-23 in the fourth quarter to win 108-107."
+    },
+    {
+      "kind": "moment",
+      "clock": "0:55",
+      "text": "BUZELIS GOES AHEAD",
+      "caption": "Matas Buzelis changed hands and finished a go-ahead finger-roll with 55.1 seconds left, then got a piece of Aaron Nesmith's shot."
+    },
+    {
+      "kind": "payoff",
+      "text": "THREE STRAIGHT WINS",
+      "caption": "The one-point win was Chicago's third in a row and extended Indiana's road losing streak to five games."
+    }
   ],
   "sources": [
-    { "claim": "Final 99-96; Castle 26 pts (10-15 FG), Wembanyama 25 pts 16 reb, Dončić 31, Spurs trailed 54-38 at half, led 27-14 after Q1, won Q3 30-14 tying 68-68 on Keldon Johnson three, Castle three made it 96-90 with 43.4s left, advance to knockout round, Lakers eliminated", "url": "https://abcnews.com/Sports/wireStory/spurs-ride-half-surge-earn-spot-nba-cup-138493687" },
-    { "claim": "Quarter scores LAL 27-27-14-28, SAS 14-24-30-31", "url": "https://www.espn.com/nba/recap/_/gameId/401909333" }
+    {
+      "claim": "Final Bulls 108, Pacers 107; Buzelis 22 pts and go-ahead finger-roll with 55.1s left after changing hands, blocked/contested Nesmith shot; Bulls third straight win; Pacers road losing streak five; Hield 19 pts 8 ast, Tre Jones 19; Bulls trailed 84-78 entering Q4; first lead since early in Q1 on Jordan Hawkins basket with 4 minutes left; Pacers 16-0 run and 17-point lead in Q1",
+      "url": "https://www.espn.com/nba/recap?gameId=401910048"
+    },
+    {
+      "claim": "Quarter scores IND 32-26-26-23, CHI 21-29-28-30",
+      "url": "https://www.espn.com/nba/recap?gameId=401910048"
+    }
   ]
 }
