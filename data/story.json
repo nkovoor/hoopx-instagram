@@ -1,59 +1,49 @@
 {
-  "etDate": "2026-11-28",
-  "type": "comeback",
-  "player": {
-    "name": "Matas Buzelis",
-    "team": "CHI"
-  },
-  "hook": {
-    "line1": "MATAS BUZELIS",
-    "line2": "BULLS RALLY FOR THE WIN",
-    "tag": "ONE-POINT THRILLER"
-  },
-  "caption": "Down 17 early and trailing entering the fourth, the Chicago Bulls stormed back as Matas Buzelis scored 22 points, hit the go-ahead finger-roll with 55.1 seconds left and got a hand on Aaron Nesmith's shot to beat the Indiana Pacers 108-107.",
-  "storyLine": "BUZELIS WINS IT FOR CHICAGO",
+  "etDate": "2026-11-29",
+  "type": "game-winner",
+  "player": { "name": "Gui Santos", "team": "GSW" },
+  "hook": { "line1": "GUI SANTOS", "line2": "BUZZER-BEATER STUNS CLIPPERS", "tag": "105-103" },
+  "caption": "Down by as many as 16, the Golden State Warriors rallied and Gui Santos finished a Yaxel Lendeborg pass at the buzzer to beat the Los Angeles Clippers 105-103 for a ninth straight home win.",
+  "storyLine": "GUI SANTOS AT THE BUZZER",
   "beats": [
     {
       "kind": "text",
-      "text": "BULLS DOWN 17 EARLY",
-      "caption": "The Indiana Pacers went on a 16-0 run in the first quarter and led the Chicago Bulls by 17 points."
+      "text": "WARRIORS DOWN 16",
+      "caption": "The Golden State Warriors trailed the Los Angeles Clippers by as many as 16 points at Chase Center."
     },
     {
       "kind": "stat",
-      "value": "84-78",
-      "label": "PACERS LEAD AFTER THREE",
-      "caption": "Indiana still led 84-78 entering the fourth quarter, and Chicago had not led since early in the first quarter."
+      "value": "9 THREES",
+      "label": "SECOND-HALF WARRIORS",
+      "caption": "Golden State knocked down nine 3-pointers after halftime while the Clippers made just two in the final two quarters."
     },
     {
       "kind": "stat",
-      "value": "22 PTS",
-      "label": "MATAS BUZELIS",
-      "caption": "Matas Buzelis scored 22 points, while Buddy Hield and Tre Jones each added 19 for Chicago."
+      "value": "50 PTS",
+      "label": "LENDEBORG + PODZIEMSKI",
+      "caption": "Yaxel Lendeborg and Brandin Podziemski combined for 50 points to lead the Warriors."
     },
     {
       "kind": "quarters",
-      "caption": "Chicago outscored Indiana 30-23 in the fourth quarter to win 108-107."
+      "caption": "The Warriors outscored the Clippers 25-19 in the fourth quarter to force the finish."
     },
     {
       "kind": "moment",
-      "clock": "0:55",
-      "text": "BUZELIS GOES AHEAD",
-      "caption": "Matas Buzelis changed hands and finished a go-ahead finger-roll with 55.1 seconds left, then got a piece of Aaron Nesmith's shot."
+      "clock": "0:00",
+      "score": "103-103",
+      "text": "SANTOS AT THE BUZZER",
+      "caption": "With the game tied, Yaxel Lendeborg slipped a pass to a wide-open Gui Santos, who laid it in at the buzzer."
     },
     {
       "kind": "payoff",
-      "text": "THREE STRAIGHT WINS",
-      "caption": "The one-point win was Chicago's third in a row and extended Indiana's road losing streak to five games."
+      "text": "NINE STRAIGHT AT HOME",
+      "caption": "The 105-103 win was the Golden State Warriors' ninth straight at Chase Center and sent the Clippers to their seventh straight loss."
     }
   ],
   "sources": [
-    {
-      "claim": "Final Bulls 108, Pacers 107; Buzelis 22 pts and go-ahead finger-roll with 55.1s left after changing hands, blocked/contested Nesmith shot; Bulls third straight win; Pacers road losing streak five; Hield 19 pts 8 ast, Tre Jones 19; Bulls trailed 84-78 entering Q4; first lead since early in Q1 on Jordan Hawkins basket with 4 minutes left; Pacers 16-0 run and 17-point lead in Q1",
-      "url": "https://www.espn.com/nba/recap?gameId=401910048"
-    },
-    {
-      "claim": "Quarter scores IND 32-26-26-23, CHI 21-29-28-30",
-      "url": "https://www.espn.com/nba/recap?gameId=401910048"
-    }
+    { "claim": "Warriors 105, Clippers 103; down by as many as 16; Lendeborg and Podziemski combined for 50; Santos layup at the buzzer on Lendeborg assist", "url": "https://www.yardbarker.com/nba/articles/warriors_beat_clippers_105_103_as_lendeborg_and_podziemski_combine_for_50/s1_17668_44639323" },
+    { "claim": "Game tied, Lendeborg pass to wide-open Santos, buzzer-beating layup; nine 3-pointers in second half; Clippers made two 3s in final two quarters; ninth straight home win", "url": "https://sports.yahoo.com/nba/articles/warriors-complete-comeback-win-buzzer-071552878.html" },
+    { "claim": "Quarter scores CLP 31-28-25-19, GSW 22-28-30-25; final 105-103", "url": "https://www.espn.com/nba/recap?gameId=401910059" },
+    { "claim": "Clippers lost seventh straight (4-15)", "url": "https://www.yardbarker.com/nba/articles/warriors_beat_clippers_105_103_as_lendeborg_and_podziemski_combine_for_50/s1_17668_44639323" }
   ]
 }
