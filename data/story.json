@@ -1,49 +1,41 @@
 {
-  "etDate": "2026-11-29",
-  "type": "game-winner",
-  "player": { "name": "Gui Santos", "team": "GSW" },
-  "hook": { "line1": "GUI SANTOS", "line2": "BUZZER-BEATER STUNS CLIPPERS", "tag": "105-103" },
-  "caption": "Down by as many as 16, the Golden State Warriors rallied and Gui Santos finished a Yaxel Lendeborg pass at the buzzer to beat the Los Angeles Clippers 105-103 for a ninth straight home win.",
-  "storyLine": "GUI SANTOS AT THE BUZZER",
+  "etDate": "2026-11-30",
+  "type": "upset",
+  "player": { "name": "Ryan Rollins", "team": "MIL" },
+  "hook": { "line1": "BUCKS STUN SPURS", "line2": "43-POINT FIRST QUARTER", "tag": "132-125" },
+  "caption": "Milwaukee (now 4-18) went off for 43 in the first quarter, led by 26 and held off a 43-point Spurs fourth to beat San Antonio 132-125.",
+  "storyLine": "BUCKS BOMBED THE SPURS",
   "beats": [
     {
       "kind": "text",
-      "text": "WARRIORS DOWN 16",
-      "caption": "The Golden State Warriors trailed the Los Angeles Clippers by as many as 16 points at Chase Center."
+      "text": "43 IN THE FIRST",
+      "caption": "The Milwaukee Bucks scored 43 points in the first quarter against the San Antonio Spurs."
     },
     {
       "kind": "stat",
-      "value": "9 THREES",
-      "label": "SECOND-HALF WARRIORS",
-      "caption": "Golden State knocked down nine 3-pointers after halftime while the Clippers made just two in the final two quarters."
+      "value": "20 THREES",
+      "label": "BUCKS MADE 20 OF 40",
+      "caption": "Milwaukee hit 20 of 40 from three-point range and dished out 38 assists."
     },
     {
       "kind": "stat",
-      "value": "50 PTS",
-      "label": "LENDEBORG + PODZIEMSKI",
-      "caption": "Yaxel Lendeborg and Brandin Podziemski combined for 50 points to lead the Warriors."
+      "value": "+26",
+      "label": "BIGGEST BUCKS LEAD",
+      "caption": "The Bucks led by as many as 26 points, and the Spurs never led by more than three."
     },
     {
       "kind": "quarters",
-      "caption": "The Warriors outscored the Clippers 25-19 in the fourth quarter to force the finish."
-    },
-    {
-      "kind": "moment",
-      "clock": "0:00",
-      "score": "103-103",
-      "text": "SANTOS AT THE BUZZER",
-      "caption": "With the game tied, Yaxel Lendeborg slipped a pass to a wide-open Gui Santos, who laid it in at the buzzer."
+      "caption": "San Antonio poured in 43 in the fourth quarter, but the hole was too deep to climb out of."
     },
     {
       "kind": "payoff",
-      "text": "NINE STRAIGHT AT HOME",
-      "caption": "The 105-103 win was the Golden State Warriors' ninth straight at Chase Center and sent the Clippers to their seventh straight loss."
+      "text": "4-18 BEATS 17-5",
+      "caption": "The Bucks, now 4-18, beat a Spurs team that is 17-5, with Ryan Rollins scoring 21 and Kel'el Ware adding 20 points and 11 rebounds."
     }
   ],
   "sources": [
-    { "claim": "Warriors 105, Clippers 103; down by as many as 16; Lendeborg and Podziemski combined for 50; Santos layup at the buzzer on Lendeborg assist", "url": "https://www.yardbarker.com/nba/articles/warriors_beat_clippers_105_103_as_lendeborg_and_podziemski_combine_for_50/s1_17668_44639323" },
-    { "claim": "Game tied, Lendeborg pass to wide-open Santos, buzzer-beating layup; nine 3-pointers in second half; Clippers made two 3s in final two quarters; ninth straight home win", "url": "https://sports.yahoo.com/nba/articles/warriors-complete-comeback-win-buzzer-071552878.html" },
-    { "claim": "Quarter scores CLP 31-28-25-19, GSW 22-28-30-25; final 105-103", "url": "https://www.espn.com/nba/recap?gameId=401910059" },
-    { "claim": "Clippers lost seventh straight (4-15)", "url": "https://www.yardbarker.com/nba/articles/warriors_beat_clippers_105_103_as_lendeborg_and_podziemski_combine_for_50/s1_17668_44639323" }
+    { "claim": "Bucks 43-point first quarter vs Spurs 29; led by as many as 26; Spurs 43-point fourth quarter; 20-of-40 from three; 38 assists; Spurs' largest lead was three; Rollins 21 points; Ware 20 points and 11 rebounds", "url": "https://www.ibtimes.com.au/bucks-hold-off-spurs-after-explosive-first-quarter-1879632" },
+    { "claim": "Quarter scores SA 29-30-23-43, MIL 43-29-30-30; final 132-125; records SA 17-5, MIL 4-18", "url": "https://www.espn.com/nba/recap?gameId=401910066" },
+    { "claim": "Bucks beat Spurs 132-125 Nov 30", "url": "https://yardbarker.com/nba/articles/bucks_beat_spurs_132_125_as_rollins_scores_21/s1_17668_44644562" }
   ]
 }
