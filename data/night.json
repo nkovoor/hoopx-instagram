@@ -5,12 +5,12 @@
   "seasonType": 2,
   "mode": "hype",
   "flags": [],
-  "pendingGames": 3,
+  "pendingGames": 2,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
     "line1": "BARNES",
     "line2": "39 PTS · 9 AST",
-    "sub": "5 GAMES · 5 FINALS"
+    "sub": "6 GAMES · 6 FINALS"
   },
   "games": [
     {
@@ -210,6 +210,54 @@
       "note": ""
     },
     {
+      "id": "401910073",
+      "label": "FINAL",
+      "away": {
+        "abbr": "LAC",
+        "name": "CLIPPERS",
+        "city": "LA",
+        "nick": "CLIPPERS",
+        "score": 104,
+        "quarters": [
+          33,
+          22,
+          28,
+          21
+        ],
+        "primary": "#12173F",
+        "secondary": "#C8102E"
+      },
+      "home": {
+        "abbr": "PHX",
+        "name": "SUNS",
+        "city": "PHOENIX",
+        "nick": "SUNS",
+        "score": 94,
+        "quarters": [
+          22,
+          22,
+          28,
+          22
+        ],
+        "primary": "#29127A",
+        "secondary": "#E56020"
+      },
+      "winner": "LAC",
+      "margin": 10,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "PHX · DILLON BROOKS · 25 PTS"
+      ],
+      "star": {
+        "name": "DARIUS GARLAND",
+        "team": "LAC",
+        "line": "28 PTS",
+        "photo": "darius-garland.png"
+      },
+      "note": ""
+    },
+    {
       "id": "401910071",
       "label": "FINAL",
       "away": {
@@ -285,6 +333,7 @@
     "PACERS beat CAVALIERS 124-107; PASCAL SIAKAM had 38 PTS.",
     "76ERS beat GRIZZLIES 103-97; TYRESE MAXEY had 29 PTS.",
     "HEAT beat HAWKS 105-100; JALEN JOHNSON had 29 PTS · 7 AST.",
+    "CLIPPERS beat SUNS 104-94; DARIUS GARLAND had 28 PTS.",
     "BULLS beat KNICKS 123-117; JALEN BRUNSON had 27 PTS."
   ]
 }
