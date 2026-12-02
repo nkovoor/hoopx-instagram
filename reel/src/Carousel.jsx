@@ -87,7 +87,7 @@ export const Carousel = ({ kind, data, slide }) => {
     const h = data.top[0];
     if (slide === 0) {
       return <Cover data={data} t={t} n={1} total={total} kicker={`WEEK IN REVIEW · ${data.range}`} big={data.title} sub={data.subtitle}
-        hero={h && <div style={{ position: 'absolute', top: 250, width: '100%', display: 'flex', justifyContent: 'center' }}><div style={{ position: 'relative' }}><Portrait photo={h.photo} team={h} size={640} /><DrawRing size={640} start={0} dur={1} /></div></div>}
+        hero={h && <div style={{ position: 'absolute', top: 250, width: '100%', display: 'flex', justifyContent: 'center' }}><div style={{ position: 'relative' }}>{h.photo && <><Portrait photo={h.photo} team={h} size={640} /><DrawRing size={640} start={0} dur={1} /></>}</div></div>}
         stats={[[data.games, 'GAMES'], [data.ot, 'OVERTIMES'], [data.nights, 'NIGHTS']]} />;
     }
     if (slide === 1) {
@@ -129,7 +129,7 @@ export const Carousel = ({ kind, data, slide }) => {
       <div style={{ position: 'absolute', top: 100, width: '100%', textAlign: 'center' }}>
         <span style={{ display: 'inline-block', background: t.hot, color: t.hot === '#FFF4DC' ? '#000' : '#fff', padding: '10px 30px', borderRadius: 12, fontFamily: BEBAS, fontSize: 48, letterSpacing: '0.18em' }}>HOOPX 6 · {slide} OF 6</span>
       </div>
-      <div style={{ position: 'absolute', top: 190, width: '100%', display: 'flex', justifyContent: 'center' }}><div style={{ position: 'relative' }}><Portrait photo={p.photo} team={p} size={400} /><DrawRing size={400} start={0} dur={1} /></div></div>
+      <div style={{ position: 'absolute', top: 190, width: '100%', display: 'flex', justifyContent: 'center' }}><div style={{ position: 'relative' }}>{p.photo && <><Portrait photo={p.photo} team={p} size={400} /><DrawRing size={400} start={0} dur={1} /></>}</div></div>
       <div style={{ position: 'absolute', top: 650, width: '100%', textAlign: 'center', fontFamily: ANTON, fontSize: fit(p.name, 120, 980, 0.5), color: CREAM, lineHeight: 1, textShadow: '0 8px 0 rgba(0,0,0,0.4)' }}>{p.name.toUpperCase()}</div>
       <div style={{ position: 'absolute', top: 790, width: '100%', textAlign: 'center' }}>
         {p.line ? (

@@ -147,21 +147,17 @@ const Hook = ({ night }) => {
 
 const isLight = (c) => ['#C4CED4', '#EEE1C6', '#FDB927', '#FFC72C', '#FFFFFF'].includes((c || '').toUpperCase());
 
-// Photo (when we have one) or a team-colour badge with the team code.
-const Portrait = ({ photo, team, size, ring = GOLD }) => (
+// Photo only. No photo = no circle (a blank team-code badge looked bad).
+const Portrait = ({ photo, team, size, ring = GOLD }) => (!photo ? null : (
   <div style={{
     width: size, height: size, borderRadius: '50%', overflow: 'hidden', flexShrink: 0,
     background: `radial-gradient(circle at 50% 30%, ${team.secondary} 0%, ${team.primary} 75%)`,
     border: `${Math.max(6, size * 0.025)}px solid ${ring}`, boxSizing: 'border-box',
     display: 'flex', alignItems: 'center', justifyContent: 'center',
   }}>
-    {photo ? (
-      <Img src={staticFile(`players/${photo}`)} style={{ width: '135%', height: '135%', objectFit: 'cover', objectPosition: '50% 12%', marginTop: size * 0.06 }} />
-    ) : (
-      <span style={{ fontFamily: ANTON, fontSize: size * 0.38, color: isLight(team.primary) ? '#0b0b0b' : '#fff', letterSpacing: '0.02em' }}>{team.abbr}</span>
-    )}
+    <Img src={staticFile(`players/${photo}`)} style={{ width: '135%', height: '135%', objectFit: 'cover', objectPosition: '50% 12%', marginTop: size * 0.06 }} />
   </div>
-);
+));
 
 const TeamPanel = ({ team, top, won, enter, side }) => {
   const dim = won ? 1 : 0.85;
@@ -282,8 +278,8 @@ const PlayerOfNight = ({ night }) => {
       <Grain /><Streaks colour={p.colour} speed={0.6} />
       <div style={{ position: 'absolute', top: 150, width: '100%', textAlign: 'center', opacity: title, fontFamily: BEBAS, fontSize: 78, letterSpacing: '0.2em', color: GOLD }}>PLAYER OF THE NIGHT</div>
       <div style={{ position: 'absolute', top: 270, left: 540 - 220, transform: `scale(${pic})` }}>
-        <Portrait photo={p.photo} team={team} size={440} />
-        <DrawRing size={440} start={14} />
+        {p.photo && <Portrait photo={p.photo} team={team} size={440} />}
+        {p.photo && <DrawRing size={440} start={14} />}
       </div>
       <div style={{ position: 'absolute', top: 750, width: '100%', textAlign: 'center', transform: `translateX(${interpolate(first, [0, 1], [-900, 0])}px)`, fontFamily: ANTON, fontSize: fit(p.first, 120, 1000, 0.5), color: CREAM, lineHeight: 1 }}>{p.first}</div>
       <div style={{ position: 'absolute', top: 880, width: '100%', textAlign: 'center', transform: `translateX(${interpolate(last, [0, 1], [900, 0])}px)`, fontFamily: ANTON, fontSize: fit(p.last, 140, 1000, 0.5), color: p.colour, lineHeight: 1, textShadow: '0 0 50px rgba(255,255,255,0.25)' }}>{p.last}</div>
