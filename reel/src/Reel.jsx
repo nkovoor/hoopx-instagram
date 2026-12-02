@@ -145,6 +145,7 @@ const Hook = ({ night }) => {
   );
 };
 
+export const fullTeam = (t) => (t?.fullName || [t?.city, t?.nick].filter(Boolean).join(' ') || t?.name || t?.abbr || '').toUpperCase();
 const isLight = (c) => ['#C4CED4', '#EEE1C6', '#FDB927', '#FFC72C', '#FFFFFF'].includes((c || '').toUpperCase());
 
 // Photo only. No photo = no circle (a blank team-code badge looked bad).
@@ -170,10 +171,9 @@ const TeamPanel = ({ team, top, won, enter, side }) => {
       borderRadius: 28, overflow: 'hidden',
       boxShadow: won ? `0 0 0 6px ${GOLD}` : 'none',
     }}>
-      <div style={{ position: 'absolute', left: 44, top: 22, fontFamily: ANTON, fontSize: 118, color: ink, lineHeight: 1, opacity: dim }}>{team.abbr}</div>
-      <div style={{ position: 'absolute', left: 48, bottom: 26, width: 330, opacity: dim, color: ink, lineHeight: 1.05 }}>
-        {team.city ? <div style={{ fontFamily: BEBAS, fontSize: fit(team.city, 46, 330, 0.36), letterSpacing: '0.1em' }}>{team.city}</div> : null}
-        <div style={{ fontFamily: ANTON, fontSize: fit(team.nick || team.name, 60, 300, 0.56), letterSpacing: '0.04em' }}>{team.nick || team.name}</div>
+      <div style={{ position: 'absolute', left: 48, top: 0, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', width: 330, opacity: dim, color: ink, lineHeight: 1.05 }}>
+        {team.city ? <div style={{ fontFamily: BEBAS, fontSize: fit(team.city, 70, 330, 0.36), letterSpacing: '0.1em' }}>{team.city}</div> : null}
+        <div style={{ fontFamily: ANTON, fontSize: fit(team.nick || team.name, 96, 330, 0.56), letterSpacing: '0.04em' }}>{team.nick || team.name}</div>
       </div>
       <div style={{
         position: 'absolute', right: 44, top: 60, fontFamily: ANTON, fontSize: 180, lineHeight: 1,
@@ -196,7 +196,10 @@ const LineScore = ({ game, appear }) => {
   const cols = q.map((_, i) => (i < 4 ? `Q${i + 1}` : i === 4 ? 'OT' : `${i - 3}OT`)).concat('T');
   const row = (t, bold) => (
     <div style={{ display: 'flex', alignItems: 'center', height: 100 }}>
-      <div style={{ width: 170, fontFamily: ANTON, fontSize: 60, color: bold ? GOLD : CREAM }}>{t.abbr}</div>
+      <div style={{ width: 330, lineHeight: 1, color: bold ? GOLD : CREAM }}>
+        <div style={{ fontFamily: BEBAS, fontSize: 30, letterSpacing: '0.08em' }}>{t.city}</div>
+        <div style={{ fontFamily: ANTON, fontSize: fit(t.nick || t.name || '', 46, 320, 0.56) }}>{t.nick || t.name}</div>
+      </div>
       {(t.quarters || []).concat(t.score).map((v, i, arr) => (
         <div key={i} style={{ flex: 1, textAlign: 'center', fontFamily: ANTON, fontSize: i === arr.length - 1 ? 66 : 58, color: i === arr.length - 1 ? (bold ? GOLD : CREAM) : 'rgba(255,244,220,0.85)' }}>{v}</div>
       ))}
@@ -245,7 +248,7 @@ const GameCard = ({ game, index, total }) => {
       }}>
         <Portrait photo={game.star.photo} team={teamByAbbr(game, game.star.team)} size={230} />
         <div style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ fontFamily: BEBAS, fontSize: 38, letterSpacing: '0.16em', color: '#5b1f8a' }}>TOP PERFORMER · {game.star.team}</div>
+          <div style={{ fontFamily: BEBAS, fontSize: 38, letterSpacing: '0.16em', color: '#5b1f8a' }}>TOP PERFORMER · {fullTeam(teamByAbbr(game, game.star.team))}</div>
           <div style={{ fontFamily: ANTON, fontSize: fit(game.star.name, 76, 600, 0.5), color: '#12001f', lineHeight: 1.15 }}>{game.star.name}</div>
           <div style={{ fontFamily: ANTON, fontSize: fit(game.star.line, 58, 600, 0.5), color: RED, lineHeight: 1.15 }}>{game.star.line}</div>
         </div>
@@ -334,7 +337,7 @@ const AllScores = ({ night }) => {
   const { fps } = useVideoConfig();
   const rows = night.games;
   const rowH = Math.min(150, Math.floor(1250 / Math.max(rows.length, 1)));
-  const nm = (t) => { const n = t.nick || t.abbr || ''; return n.includes(' ') && /^TRAIL/i.test(n) ? n.split(' ').pop() : n; };
+  const nm = (t) => fullTeam(t);
   const longest = Math.max(...rows.flatMap((g) => [`${nm(g.away)} ${g.away.score}`.length, `${g.home.score} ${nm(g.home)}`.length]), 8);
   const sideW = 400; // each side's width inside the row (row inner width 888, centre gap ~88)
   const szAll = Math.min(Math.floor(rowH * 0.5), Math.floor(sideW / (longest * 0.46)));

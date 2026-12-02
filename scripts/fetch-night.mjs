@@ -138,7 +138,7 @@ export function buildNight(scoreboard, etDate) {
     if (star) {
       const otherLeads = star.team === h.abbr ? leadersOf(away) : leadersOf(home);
       const op = otherLeads.points;
-      if (op && op.value != null) extra.push(`${star.team === h.abbr ? a.abbr : h.abbr} · ${op.name.toUpperCase()} · ${op.value} PTS`);
+      if (op && op.value != null) extra.push(`${(star.team === h.abbr ? a : h).fullName.toUpperCase()} · ${op.name.toUpperCase()} · ${op.value} PTS`);
       const all = [leadersOf(home), leadersOf(away)];
       for (const [cat, k] of [['rebounds', 'REB'], ['assists', 'AST']]) {
         const best = all.map((l) => l[cat]).filter(Boolean).sort((x, y) => y.value - x.value)[0];
@@ -150,8 +150,8 @@ export function buildNight(scoreboard, etDate) {
     games.push({
       id: String(ev.id),
       label: ot ? `FINAL/${ot > 1 ? ot : ''}OT` : 'FINAL',
-      away: { abbr: a.abbr, name: a.name, city: (a.city || '').toUpperCase(), nick: (a.nick || a.name).toUpperCase(), score: a.score, quarters: a.quarters, primary: a.primary, secondary: a.secondary },
-      home: { abbr: h.abbr, name: h.name, city: (h.city || '').toUpperCase(), nick: (h.nick || h.name).toUpperCase(), score: h.score, quarters: h.quarters, primary: h.primary, secondary: h.secondary },
+      away: { abbr: a.abbr, fullName: a.fullName.toUpperCase(), name: a.name, city: (a.city || '').toUpperCase(), nick: (a.nick || a.name).toUpperCase(), score: a.score, quarters: a.quarters, primary: a.primary, secondary: a.secondary },
+      home: { abbr: h.abbr, fullName: h.fullName.toUpperCase(), name: h.name, city: (h.city || '').toUpperCase(), nick: (h.nick || h.name).toUpperCase(), score: h.score, quarters: h.quarters, primary: h.primary, secondary: h.secondary },
       winner: winner.abbr, margin, overtime: ot, tags, interest,
       leaders: extra,
       star: star ? { name: star.name.toUpperCase(), team: star.team, line: statLine(star.stats), photo: photoFor(star.name) } : { name: `${winner.name} WIN`, team: winner.abbr, line: `${h.score > a.score ? h.score : a.score}-${Math.min(h.score, a.score)}` },
@@ -180,7 +180,7 @@ export function buildNight(scoreboard, etDate) {
     teamPrimary: s.colour,
     teamSecondary: s.secondary,
     photo: photoFor(s.name),
-    note: top.note || `${s.team} WIN ${Math.max(top.home.score, top.away.score)}-${Math.min(top.home.score, top.away.score)}`,
+    note: top.note || `${(s.teamFull || s.team).toUpperCase()} WIN ${Math.max(top.home.score, top.away.score)}-${Math.min(top.home.score, top.away.score)}`,
     stats: s.stats,
   };
   const hook = s

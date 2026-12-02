@@ -4,7 +4,7 @@
 import React from 'react';
 import { AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig, interpolate, spring, Easing, Img, staticFile } from 'remotion';
 import {
-  DrawRing, SceneSeries, seqFrames, GOLD, CREAM, RED, BG, ANTON, BEBAS, OUTFIT, clamp, fit, Streaks, Grain, Wipe, Count, Header, Portrait, isLight, Outro,
+  fullTeam, DrawRing, SceneSeries, seqFrames, GOLD, CREAM, RED, BG, ANTON, BEBAS, OUTFIT, clamp, fit, Streaks, Grain, Wipe, Count, Header, Portrait, isLight, Outro,
 } from './Reel';
 
 const SAMPLE_TAG = (
@@ -233,7 +233,7 @@ const QuartersBeat = ({ beat, night, story, team }) => {
         })}
       </div>
       <div style={{ position: 'absolute', top: 1340, left: 0, right: 0, display: 'flex', justifyContent: 'center', gap: 60, fontFamily: ANTON, fontSize: 64, color: CREAM }}>
-        <span style={{ color: GOLD }}>■ {game.away.abbr} {game.away.score}</span><span>■ {game.home.abbr} {game.home.score}</span>
+        <span style={{ color: GOLD }}>■ {fullTeam(game.away)} {game.away.score}</span><span>■ {fullTeam(game.home)} {game.home.score}</span>
       </div>
       {beat.sub && <div style={{ position: 'absolute', top: 1500, left: 70, right: 70, textAlign: 'center', fontFamily: BEBAS, fontSize: fit(beat.sub, 70, 940, 0.36), letterSpacing: '0.08em', color: GOLD }}>{beat.sub}</div>}
     </Frame>
@@ -502,7 +502,7 @@ const ScoresPage = ({ games, page, pages }) => {
                 return (
                   <div key={k} style={{ display: 'flex', alignItems: 'center', gap: 18, fontFamily: ANTON, fontSize: 84, lineHeight: 1, color: won ? GOLD : CREAM, opacity: won ? 1 : 0.85 }}>
                     <span style={{ width: 22, height: 70, borderRadius: 6, background: t.primary, border: `3px solid ${t.secondary}` }} />
-                    <span style={{ width: 300, fontSize: fit(t.nick || t.abbr, 84, 300, 0.5) }}>{t.nick || t.abbr}</span><span>{t.score}</span>
+                    <span style={{ width: 300, fontSize: 56, lineHeight: 1, whiteSpace: 'normal' }}>{fullTeam(t)}</span><span>{t.score}</span>
                   </div>
                 );
               })}

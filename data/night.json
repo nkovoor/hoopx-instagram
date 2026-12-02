@@ -29,7 +29,8 @@
           31
         ],
         "primary": "#D91244",
-        "secondary": "#000000"
+        "secondary": "#000000",
+        "fullName": "TORONTO RAPTORS"
       },
       "home": {
         "abbr": "HOU",
@@ -44,14 +45,15 @@
           29
         ],
         "primary": "#CE0E2D",
-        "secondary": "#000000"
+        "secondary": "#000000",
+        "fullName": "HOUSTON ROCKETS"
       },
       "winner": "HOU",
       "margin": 5,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "HOU · KEVIN DURANT · 23 PTS",
+        "HOUSTON ROCKETS · KEVIN DURANT · 23 PTS",
         "REB LEADER · TARI EASON · 11"
       ],
       "star": {
@@ -78,7 +80,8 @@
           31
         ],
         "primary": "#0C2340",
-        "secondary": "#FFD520"
+        "secondary": "#FFD520",
+        "fullName": "INDIANA PACERS"
       },
       "home": {
         "abbr": "CLE",
@@ -93,14 +96,15 @@
           16
         ],
         "primary": "#860038",
-        "secondary": "#BC945C"
+        "secondary": "#BC945C",
+        "fullName": "CLEVELAND CAVALIERS"
       },
       "winner": "IND",
       "margin": 17,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "CLE · DONOVAN MITCHELL · 27 PTS",
+        "CLEVELAND CAVALIERS · DONOVAN MITCHELL · 27 PTS",
         "REB LEADER · JARRETT ALLEN · 12"
       ],
       "star": {
@@ -127,7 +131,8 @@
           12
         ],
         "primary": "#5D76A9",
-        "secondary": "#12173F"
+        "secondary": "#12173F",
+        "fullName": "MEMPHIS GRIZZLIES"
       },
       "home": {
         "abbr": "PHI",
@@ -142,14 +147,15 @@
           23
         ],
         "primary": "#1D428A",
-        "secondary": "#E01234"
+        "secondary": "#E01234",
+        "fullName": "PHILADELPHIA 76ERS"
       },
       "winner": "PHI",
       "margin": 6,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "MEM · CEDRIC COWARD · 24 PTS",
+        "MEMPHIS GRIZZLIES · CEDRIC COWARD · 24 PTS",
         "REB LEADER · JOEL EMBIID · 11"
       ],
       "star": {
@@ -176,7 +182,8 @@
           24
         ],
         "primary": "#C8102E",
-        "secondary": "#FDB927"
+        "secondary": "#FDB927",
+        "fullName": "ATLANTA HAWKS"
       },
       "home": {
         "abbr": "MIA",
@@ -191,14 +198,15 @@
           25
         ],
         "primary": "#98002E",
-        "secondary": "#000000"
+        "secondary": "#000000",
+        "fullName": "MIAMI HEAT"
       },
       "winner": "MIA",
       "margin": 5,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "MIA · GIANNIS ANTETOKOUNMPO · 27 PTS",
+        "MIAMI HEAT · GIANNIS ANTETOKOUNMPO · 27 PTS",
         "REB LEADER · BAM ADEBAYO · 10"
       ],
       "star": {
@@ -225,7 +233,8 @@
           21
         ],
         "primary": "#12173F",
-        "secondary": "#C8102E"
+        "secondary": "#C8102E",
+        "fullName": "LA CLIPPERS"
       },
       "home": {
         "abbr": "PHX",
@@ -240,14 +249,15 @@
           22
         ],
         "primary": "#29127A",
-        "secondary": "#E56020"
+        "secondary": "#E56020",
+        "fullName": "PHOENIX SUNS"
       },
       "winner": "LAC",
       "margin": 10,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "PHX · DILLON BROOKS · 25 PTS"
+        "PHOENIX SUNS · DILLON BROOKS · 25 PTS"
       ],
       "star": {
         "name": "DARIUS GARLAND",
@@ -273,7 +283,8 @@
           27
         ],
         "primary": "#1D428A",
-        "secondary": "#F58426"
+        "secondary": "#F58426",
+        "fullName": "NEW YORK KNICKS"
       },
       "home": {
         "abbr": "CHI",
@@ -288,14 +299,15 @@
           37
         ],
         "primary": "#CE1141",
-        "secondary": "#000000"
+        "secondary": "#000000",
+        "fullName": "CHICAGO BULLS"
       },
       "winner": "CHI",
       "margin": 6,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "CHI · MATAS BUZELIS · 26 PTS",
+        "CHICAGO BULLS · MATAS BUZELIS · 26 PTS",
         "REB LEADER · KARL-ANTHONY TOWNS · 13"
       ],
       "star": {
@@ -322,7 +334,8 @@
           40
         ],
         "primary": "#4E008E",
-        "secondary": "#79A3DC"
+        "secondary": "#79A3DC",
+        "fullName": "UTAH JAZZ"
       },
       "home": {
         "abbr": "GSW",
@@ -337,14 +350,15 @@
           36
         ],
         "primary": "#1D428A",
-        "secondary": "#FDB927"
+        "secondary": "#FDB927",
+        "fullName": "GOLDEN STATE WARRIORS"
       },
       "winner": "UTA",
       "margin": 4,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "GSW · YAXEL LENDEBORG · 22 PTS",
+        "GOLDEN STATE WARRIORS · YAXEL LENDEBORG · 22 PTS",
         "REB LEADER · JAXSON HAYES · 10"
       ],
       "star": {
@@ -371,7 +385,8 @@
           26
         ],
         "primary": "#266092",
-        "secondary": "#79BC43"
+        "secondary": "#79BC43",
+        "fullName": "MINNESOTA TIMBERWOLVES"
       },
       "home": {
         "abbr": "POR",
@@ -386,14 +401,15 @@
           18
         ],
         "primary": "#E03A3E",
-        "secondary": "#000000"
+        "secondary": "#000000",
+        "fullName": "PORTLAND TRAIL BLAZERS"
       },
       "winner": "MIN",
       "margin": 9,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "MIN · JONATHAN KUMINGA · 20 PTS",
+        "MINNESOTA TIMBERWOLVES · JONATHAN KUMINGA · 20 PTS",
         "REB LEADER · DENI AVDIJA · 15"
       ],
       "star": {
@@ -414,7 +430,7 @@
     "teamPrimary": "#D91244",
     "teamSecondary": "#000000",
     "photo": "scottie-barnes.png",
-    "note": "TOR WIN 119-114",
+    "note": "TORONTO RAPTORS WIN 119-114",
     "stats": [
       {
         "k": "PTS",
