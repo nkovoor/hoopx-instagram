@@ -1,41 +1,61 @@
 {
-  "etDate": "2026-11-30",
-  "type": "upset",
-  "player": { "name": "Ryan Rollins", "team": "MIL" },
-  "hook": { "line1": "BUCKS STUN SPURS", "line2": "43-POINT FIRST QUARTER", "tag": "132-125" },
-  "caption": "Milwaukee (now 4-18) went off for 43 in the first quarter, led by 26 and held off a 43-point Spurs fourth to beat San Antonio 132-125.",
-  "storyLine": "BUCKS BOMBED THE SPURS",
+  "etDate": "2026-12-01",
+  "type": "comeback",
+  "player": {
+    "name": "Ace Bailey",
+    "team": "UTA"
+  },
+  "hook": {
+    "line1": "JAZZ RALLY FROM 21 DOWN",
+    "line2": "ACE BAILEY SEASON-HIGH 26",
+    "tag": "114-110"
+  },
+  "caption": "Utah trailed Golden State by 21 in the second quarter, then stormed back behind a season-high 26 from Ace Bailey to win 114-110 and end the Warriors' nine-game home winning streak.",
+  "storyLine": "JAZZ STUN THE WARRIORS",
   "beats": [
     {
       "kind": "text",
-      "text": "43 IN THE FIRST",
-      "caption": "The Milwaukee Bucks scored 43 points in the first quarter against the San Antonio Spurs."
+      "text": "DOWN 21",
+      "caption": "The Utah Jazz trailed the Golden State Warriors 52-31 in the second quarter in San Francisco."
     },
     {
       "kind": "stat",
-      "value": "20 THREES",
-      "label": "BUCKS MADE 20 OF 40",
-      "caption": "Milwaukee hit 20 of 40 from three-point range and dished out 38 assists."
+      "value": "26 PTS",
+      "label": "ACE BAILEY SEASON HIGH",
+      "caption": "Ace Bailey scored a season-high 26 points to lead Utah."
     },
     {
       "kind": "stat",
-      "value": "+26",
-      "label": "BIGGEST BUCKS LEAD",
-      "caption": "The Bucks led by as many as 26 points, and the Spurs never led by more than three."
+      "value": "40",
+      "label": "JAZZ FOURTH QUARTER",
+      "caption": "Utah poured in 40 points in the fourth quarter while holding Golden State to 36."
     },
     {
       "kind": "quarters",
-      "caption": "San Antonio poured in 43 in the fourth quarter, but the hole was too deep to climb out of."
+      "caption": "The Warriors won the first quarter 34-18, but Utah outscored them 27-14 in the third and 40-36 in the fourth."
     },
     {
       "kind": "payoff",
-      "text": "4-18 BEATS 17-5",
-      "caption": "The Bucks, now 4-18, beat a Spurs team that is 17-5, with Ryan Rollins scoring 21 and Kel'el Ware adding 20 points and 11 rebounds."
+      "text": "9 STRAIGHT ENDED",
+      "caption": "The Utah Jazz won 114-110 and ended the Golden State Warriors' nine-game home winning streak."
     }
   ],
   "sources": [
-    { "claim": "Bucks 43-point first quarter vs Spurs 29; led by as many as 26; Spurs 43-point fourth quarter; 20-of-40 from three; 38 assists; Spurs' largest lead was three; Rollins 21 points; Ware 20 points and 11 rebounds", "url": "https://www.ibtimes.com.au/bucks-hold-off-spurs-after-explosive-first-quarter-1879632" },
-    { "claim": "Quarter scores SA 29-30-23-43, MIL 43-29-30-30; final 132-125; records SA 17-5, MIL 4-18", "url": "https://www.espn.com/nba/recap?gameId=401910066" },
-    { "claim": "Bucks beat Spurs 132-125 Nov 30", "url": "https://yardbarker.com/nba/articles/bucks_beat_spurs_132_125_as_rollins_scores_21/s1_17668_44644562" }
+    {
+      "claim": "Jazz trailed by 21 (52-31) and rallied to win 114-110",
+      "url": "https://www.theticket.com/2026/12/01/ace-bailey-helps-jazz-rally-from-down-21-to-end-warriors-home-win-streak/"
+    },
+    {
+      "claim": "Ace Bailey scored a season-high 26 points",
+      "url": "https://www.theticket.com/2026/12/01/ace-bailey-helps-jazz-rally-from-down-21-to-end-warriors-home-win-streak/"
+    },
+    {
+      "claim": "Warriors' nine-game home winning streak ended",
+      "url": "https://www.theticket.com/2026/12/01/ace-bailey-helps-jazz-rally-from-down-21-to-end-warriors-home-win-streak/"
+    },
+    {
+      "claim": "Quarter scores UTA 18-29-27-40, GSW 34-26-14-36; final 114-110",
+      "url": "https://www.espn.com/nba/scoreboard/_/date/20261201"
+    }
   ]
 }
