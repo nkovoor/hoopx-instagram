@@ -1,16 +1,16 @@
 {
-  "status": "incomplete",
+  "status": "ok",
   "etDate": "2026-12-01",
   "dateLabel": "TUESDAY · DECEMBER 1",
   "seasonType": 2,
   "mode": "hype",
   "flags": [],
-  "pendingGames": 2,
+  "pendingGames": 0,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
     "line1": "BARNES",
     "line2": "39 PTS · 9 AST",
-    "sub": "6 GAMES · 6 FINALS"
+    "sub": "8 GAMES · 8 FINALS"
   },
   "games": [
     {
@@ -305,6 +305,104 @@
         "photo": "jalen-brunson.png"
       },
       "note": ""
+    },
+    {
+      "id": "401910075",
+      "label": "FINAL",
+      "away": {
+        "abbr": "UTA",
+        "name": "JAZZ",
+        "city": "UTAH",
+        "nick": "JAZZ",
+        "score": 114,
+        "quarters": [
+          18,
+          29,
+          27,
+          40
+        ],
+        "primary": "#4E008E",
+        "secondary": "#79A3DC"
+      },
+      "home": {
+        "abbr": "GSW",
+        "name": "WARRIORS",
+        "city": "GOLDEN STATE",
+        "nick": "WARRIORS",
+        "score": 110,
+        "quarters": [
+          34,
+          26,
+          14,
+          36
+        ],
+        "primary": "#1D428A",
+        "secondary": "#FDB927"
+      },
+      "winner": "UTA",
+      "margin": 4,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "GSW · YAXEL LENDEBORG · 22 PTS",
+        "REB LEADER · JAXSON HAYES · 10"
+      ],
+      "star": {
+        "name": "ACE BAILEY",
+        "team": "UTA",
+        "line": "26 PTS",
+        "photo": null
+      },
+      "note": ""
+    },
+    {
+      "id": "401910074",
+      "label": "FINAL",
+      "away": {
+        "abbr": "MIN",
+        "name": "TIMBERWOLVES",
+        "city": "MINNESOTA",
+        "nick": "TIMBERWOLVES",
+        "score": 113,
+        "quarters": [
+          21,
+          38,
+          28,
+          26
+        ],
+        "primary": "#266092",
+        "secondary": "#79BC43"
+      },
+      "home": {
+        "abbr": "POR",
+        "name": "TRAIL BLAZERS",
+        "city": "PORTLAND",
+        "nick": "TRAIL BLAZERS",
+        "score": 104,
+        "quarters": [
+          29,
+          30,
+          27,
+          18
+        ],
+        "primary": "#E03A3E",
+        "secondary": "#000000"
+      },
+      "winner": "MIN",
+      "margin": 9,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "MIN · JONATHAN KUMINGA · 20 PTS",
+        "REB LEADER · DENI AVDIJA · 15"
+      ],
+      "star": {
+        "name": "TOUMANI CAMARA",
+        "team": "POR",
+        "line": "26 PTS",
+        "photo": null
+      },
+      "note": ""
     }
   ],
   "potn": {
@@ -334,6 +432,8 @@
     "76ERS beat GRIZZLIES 103-97; TYRESE MAXEY had 29 PTS.",
     "HEAT beat HAWKS 105-100; JALEN JOHNSON had 29 PTS · 7 AST.",
     "CLIPPERS beat SUNS 104-94; DARIUS GARLAND had 28 PTS.",
-    "BULLS beat KNICKS 123-117; JALEN BRUNSON had 27 PTS."
+    "BULLS beat KNICKS 123-117; JALEN BRUNSON had 27 PTS.",
+    "JAZZ beat WARRIORS 114-110; ACE BAILEY had 26 PTS.",
+    "TIMBERWOLVES beat TRAIL BLAZERS 113-104; TOUMANI CAMARA had 26 PTS."
   ]
 }
