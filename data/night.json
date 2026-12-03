@@ -1,455 +1,623 @@
 {
   "status": "ok",
-  "etDate": "2026-12-01",
-  "dateLabel": "TUESDAY · DECEMBER 1",
+  "etDate": "2026-12-02",
+  "dateLabel": "WEDNESDAY · DECEMBER 2",
   "seasonType": 2,
   "mode": "hype",
-  "flags": [],
+  "flags": [
+    "40-plus",
+    "triple-double",
+    "thriller"
+  ],
   "pendingGames": 0,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
-    "line1": "BARNES",
-    "line2": "39 PTS · 9 AST",
-    "sub": "8 GAMES · 8 FINALS"
+    "line1": "DONCIC",
+    "line2": "45 PTS · 12 REB · 11 AST",
+    "sub": "11 GAMES · 11 FINALS"
   },
   "games": [
     {
-      "id": "401910072",
+      "id": "401910081",
       "label": "FINAL",
       "away": {
-        "abbr": "TOR",
-        "name": "RAPTORS",
-        "city": "TORONTO",
-        "nick": "RAPTORS",
-        "score": 114,
+        "abbr": "LAL",
+        "fullName": "LOS ANGELES LAKERS",
+        "name": "LAKERS",
+        "city": "LOS ANGELES",
+        "nick": "LAKERS",
+        "score": 129,
         "quarters": [
+          30,
           33,
-          27,
-          23,
-          31
+          29,
+          37
         ],
-        "primary": "#D91244",
-        "secondary": "#000000",
-        "fullName": "TORONTO RAPTORS"
+        "primary": "#552583",
+        "secondary": "#FDB927"
       },
       "home": {
-        "abbr": "HOU",
-        "name": "ROCKETS",
-        "city": "HOUSTON",
-        "nick": "ROCKETS",
-        "score": 119,
+        "abbr": "NOP",
+        "fullName": "NEW ORLEANS PELICANS",
+        "name": "PELICANS",
+        "city": "NEW ORLEANS",
+        "nick": "PELICANS",
+        "score": 123,
         "quarters": [
-          32,
-          26,
-          32,
-          29
+          35,
+          34,
+          29,
+          25
         ],
-        "primary": "#CE0E2D",
-        "secondary": "#000000",
-        "fullName": "HOUSTON ROCKETS"
+        "primary": "#0A2240",
+        "secondary": "#B4975A"
       },
-      "winner": "HOU",
-      "margin": 5,
+      "winner": "LAL",
+      "margin": 6,
       "overtime": 0,
-      "tags": [],
+      "tags": [
+        "40-plus",
+        "triple-double"
+      ],
       "leaders": [
-        "HOUSTON ROCKETS · KEVIN DURANT · 23 PTS",
-        "REB LEADER · TARI EASON · 11"
+        "NEW ORLEANS PELICANS · BRYCE MCGOWENS · 22 PTS"
       ],
       "star": {
-        "name": "SCOTTIE BARNES",
-        "team": "TOR",
-        "line": "39 PTS · 9 AST",
-        "photo": "scottie-barnes.png"
+        "name": "LUKA DONCIC",
+        "team": "LAL",
+        "line": "45 PTS · 12 REB · 11 AST",
+        "photo": "luka-doncic.png"
       },
       "note": ""
     },
     {
-      "id": "401910068",
+      "id": "401910084",
       "label": "FINAL",
       "away": {
-        "abbr": "IND",
-        "name": "PACERS",
-        "city": "INDIANA",
-        "nick": "PACERS",
+        "abbr": "MIN",
+        "fullName": "MINNESOTA TIMBERWOLVES",
+        "name": "TIMBERWOLVES",
+        "city": "MINNESOTA",
+        "nick": "TIMBERWOLVES",
         "score": 124,
         "quarters": [
-          20,
-          35,
-          38,
-          31
+          19,
+          31,
+          42,
+          32
         ],
-        "primary": "#0C2340",
-        "secondary": "#FFD520",
-        "fullName": "INDIANA PACERS"
+        "primary": "#266092",
+        "secondary": "#79BC43"
       },
       "home": {
-        "abbr": "CLE",
-        "name": "CAVALIERS",
-        "city": "CLEVELAND",
-        "nick": "CAVALIERS",
-        "score": 107,
+        "abbr": "LAC",
+        "fullName": "LA CLIPPERS",
+        "name": "CLIPPERS",
+        "city": "LA",
+        "nick": "CLIPPERS",
+        "score": 122,
         "quarters": [
-          31,
-          32,
-          28,
-          16
+          36,
+          37,
+          26,
+          23
         ],
-        "primary": "#860038",
-        "secondary": "#BC945C",
-        "fullName": "CLEVELAND CAVALIERS"
+        "primary": "#12173F",
+        "secondary": "#C8102E"
       },
-      "winner": "IND",
-      "margin": 17,
+      "winner": "MIN",
+      "margin": 2,
       "overtime": 0,
-      "tags": [],
+      "tags": [
+        "thriller"
+      ],
       "leaders": [
-        "CLEVELAND CAVALIERS · DONOVAN MITCHELL · 27 PTS",
-        "REB LEADER · JARRETT ALLEN · 12"
+        "LA CLIPPERS · KEATON WAGLER · 29 PTS",
+        "REB LEADER · JOAN BERINGER · 12"
       ],
       "star": {
-        "name": "PASCAL SIAKAM",
-        "team": "IND",
-        "line": "38 PTS",
-        "photo": "pascal-siakam.png"
+        "name": "BONES HYLAND",
+        "team": "MIN",
+        "line": "32 PTS",
+        "photo": null
       },
-      "note": ""
+      "note": "DECIDED BY 2"
     },
     {
-      "id": "401910069",
+      "id": "401910077",
       "label": "FINAL",
       "away": {
-        "abbr": "MEM",
-        "name": "GRIZZLIES",
-        "city": "MEMPHIS",
-        "nick": "GRIZZLIES",
-        "score": 97,
+        "abbr": "DEN",
+        "fullName": "DENVER NUGGETS",
+        "name": "NUGGETS",
+        "city": "DENVER",
+        "nick": "NUGGETS",
+        "score": 103,
         "quarters": [
-          25,
-          33,
           27,
-          12
+          21,
+          27,
+          28
         ],
-        "primary": "#5D76A9",
-        "secondary": "#12173F",
-        "fullName": "MEMPHIS GRIZZLIES"
+        "primary": "#0E2240",
+        "secondary": "#FEC524"
       },
       "home": {
         "abbr": "PHI",
+        "fullName": "PHILADELPHIA 76ERS",
         "name": "76ERS",
         "city": "PHILADELPHIA",
         "nick": "76ERS",
-        "score": 103,
+        "score": 119,
         "quarters": [
-          30,
-          22,
-          28,
-          23
+          36,
+          34,
+          31,
+          18
         ],
         "primary": "#1D428A",
-        "secondary": "#E01234",
-        "fullName": "PHILADELPHIA 76ERS"
+        "secondary": "#E01234"
       },
       "winner": "PHI",
-      "margin": 6,
+      "margin": 16,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "MEMPHIS GRIZZLIES · CEDRIC COWARD · 24 PTS",
-        "REB LEADER · JOEL EMBIID · 11"
+        "PHILADELPHIA 76ERS · TYRESE MAXEY · 26 PTS",
+        "REB LEADER · ADEM BONA · 15"
       ],
       "star": {
-        "name": "TYRESE MAXEY",
-        "team": "PHI",
-        "line": "29 PTS",
-        "photo": "tyrese-maxey.png"
+        "name": "JAMAL MURRAY",
+        "team": "DEN",
+        "line": "39 PTS",
+        "photo": "jamal-murray.png"
       },
       "note": ""
     },
     {
-      "id": "401910070",
+      "id": "401910082",
       "label": "FINAL",
       "away": {
-        "abbr": "ATL",
-        "name": "HAWKS",
-        "city": "ATLANTA",
-        "nick": "HAWKS",
-        "score": 100,
+        "abbr": "BKN",
+        "fullName": "BROOKLYN NETS",
+        "name": "NETS",
+        "city": "BROOKLYN",
+        "nick": "NETS",
+        "score": 119,
         "quarters": [
-          21,
-          34,
-          21,
-          24
+          25,
+          36,
+          23,
+          35
         ],
-        "primary": "#C8102E",
-        "secondary": "#FDB927",
-        "fullName": "ATLANTA HAWKS"
+        "primary": "#000000",
+        "secondary": "#FFFFFF"
       },
       "home": {
-        "abbr": "MIA",
-        "name": "HEAT",
-        "city": "MIAMI",
-        "nick": "HEAT",
-        "score": 105,
+        "abbr": "OKC",
+        "fullName": "OKLAHOMA CITY THUNDER",
+        "name": "THUNDER",
+        "city": "OKLAHOMA CITY",
+        "nick": "THUNDER",
+        "score": 111,
         "quarters": [
-          31,
-          24,
+          30,
           25,
-          25
+          30,
+          26
         ],
-        "primary": "#98002E",
-        "secondary": "#000000",
-        "fullName": "MIAMI HEAT"
+        "primary": "#007AC1",
+        "secondary": "#EF3B24"
       },
-      "winner": "MIA",
-      "margin": 5,
+      "winner": "BKN",
+      "margin": 8,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "MIAMI HEAT · GIANNIS ANTETOKOUNMPO · 27 PTS",
-        "REB LEADER · BAM ADEBAYO · 10"
+        "OKLAHOMA CITY THUNDER · SHAI GILGEOUS-ALEXANDER · 33 PTS",
+        "REB LEADER · ISAIAH HARTENSTEIN · 11"
+      ],
+      "star": {
+        "name": "MICHAEL PORTER JR.",
+        "team": "BKN",
+        "line": "35 PTS",
+        "photo": "michael-porter-jr.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910088",
+      "label": "FINAL",
+      "away": {
+        "abbr": "TOR",
+        "fullName": "TORONTO RAPTORS",
+        "name": "RAPTORS",
+        "city": "TORONTO",
+        "nick": "RAPTORS",
+        "score": 109,
+        "quarters": [
+          23,
+          26,
+          33,
+          27
+        ],
+        "primary": "#D91244",
+        "secondary": "#000000"
+      },
+      "home": {
+        "abbr": "SAS",
+        "fullName": "SAN ANTONIO SPURS",
+        "name": "SPURS",
+        "city": "SAN ANTONIO",
+        "nick": "SPURS",
+        "score": 120,
+        "quarters": [
+          29,
+          24,
+          33,
+          34
+        ],
+        "primary": "#000000",
+        "secondary": "#C4CED4"
+      },
+      "winner": "SAS",
+      "margin": 11,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "TORONTO RAPTORS · ALLEN GRAVES · 25 PTS"
+      ],
+      "star": {
+        "name": "VICTOR WEMBANYAMA",
+        "team": "SAS",
+        "line": "34 PTS · 11 REB · 5 AST",
+        "photo": "victor-wembanyama.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910083",
+      "label": "FINAL",
+      "away": {
+        "abbr": "SAC",
+        "fullName": "SACRAMENTO KINGS",
+        "name": "KINGS",
+        "city": "SACRAMENTO",
+        "nick": "KINGS",
+        "score": 101,
+        "quarters": [
+          23,
+          24,
+          30,
+          24
+        ],
+        "primary": "#5A2D81",
+        "secondary": "#6A7A82"
+      },
+      "home": {
+        "abbr": "PHX",
+        "fullName": "PHOENIX SUNS",
+        "name": "SUNS",
+        "city": "PHOENIX",
+        "nick": "SUNS",
+        "score": 116,
+        "quarters": [
+          25,
+          39,
+          30,
+          22
+        ],
+        "primary": "#29127A",
+        "secondary": "#E56020"
+      },
+      "winner": "PHX",
+      "margin": 15,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "SACRAMENTO KINGS · DARIUS ACUFF JR. · 23 PTS",
+        "REB LEADER · KHAMAN MALUACH · 11"
+      ],
+      "star": {
+        "name": "DEVIN BOOKER",
+        "team": "PHX",
+        "line": "31 PTS",
+        "photo": "devin-booker.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910079",
+      "label": "FINAL",
+      "away": {
+        "abbr": "ORL",
+        "fullName": "ORLANDO MAGIC",
+        "name": "MAGIC",
+        "city": "ORLANDO",
+        "nick": "MAGIC",
+        "score": 104,
+        "quarters": [
+          23,
+          26,
+          28,
+          27
+        ],
+        "primary": "#0150B5",
+        "secondary": "#9CA0A3"
+      },
+      "home": {
+        "abbr": "DAL",
+        "fullName": "DALLAS MAVERICKS",
+        "name": "MAVERICKS",
+        "city": "DALLAS",
+        "nick": "MAVERICKS",
+        "score": 96,
+        "quarters": [
+          31,
+          25,
+          20,
+          20
+        ],
+        "primary": "#0064B1",
+        "secondary": "#BBC4CA"
+      },
+      "winner": "ORL",
+      "margin": 8,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "ORLANDO MAGIC · FRANZ WAGNER · 26 PTS",
+        "REB LEADER · FRANZ WAGNER · 12"
+      ],
+      "star": {
+        "name": "COOPER FLAGG",
+        "team": "DAL",
+        "line": "28 PTS · 8 REB · 10 AST",
+        "photo": "cooper-flagg.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910085",
+      "label": "FINAL",
+      "away": {
+        "abbr": "IND",
+        "fullName": "INDIANA PACERS",
+        "name": "PACERS",
+        "city": "INDIANA",
+        "nick": "PACERS",
+        "score": 127,
+        "quarters": [
+          36,
+          31,
+          36,
+          24
+        ],
+        "primary": "#0C2340",
+        "secondary": "#FFD520"
+      },
+      "home": {
+        "abbr": "ATL",
+        "fullName": "ATLANTA HAWKS",
+        "name": "HAWKS",
+        "city": "ATLANTA",
+        "nick": "HAWKS",
+        "score": 119,
+        "quarters": [
+          35,
+          28,
+          29,
+          27
+        ],
+        "primary": "#C8102E",
+        "secondary": "#FDB927"
+      },
+      "winner": "IND",
+      "margin": 8,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "INDIANA PACERS · PASCAL SIAKAM · 24 PTS",
+        "AST LEADER · ANDREW NEMBHARD · 12"
       ],
       "star": {
         "name": "JALEN JOHNSON",
         "team": "ATL",
-        "line": "29 PTS · 7 AST",
+        "line": "26 PTS · 8 REB",
         "photo": null
       },
       "note": ""
     },
     {
-      "id": "401910073",
+      "id": "401910078",
       "label": "FINAL",
       "away": {
-        "abbr": "LAC",
-        "name": "CLIPPERS",
-        "city": "LA",
-        "nick": "CLIPPERS",
-        "score": 104,
+        "abbr": "CHA",
+        "fullName": "CHARLOTTE HORNETS",
+        "name": "HORNETS",
+        "city": "CHARLOTTE",
+        "nick": "HORNETS",
+        "score": 99,
         "quarters": [
-          33,
-          22,
-          28,
-          21
-        ],
-        "primary": "#12173F",
-        "secondary": "#C8102E",
-        "fullName": "LA CLIPPERS"
-      },
-      "home": {
-        "abbr": "PHX",
-        "name": "SUNS",
-        "city": "PHOENIX",
-        "nick": "SUNS",
-        "score": 94,
-        "quarters": [
-          22,
-          22,
-          28,
-          22
-        ],
-        "primary": "#29127A",
-        "secondary": "#E56020",
-        "fullName": "PHOENIX SUNS"
-      },
-      "winner": "LAC",
-      "margin": 10,
-      "overtime": 0,
-      "tags": [],
-      "leaders": [
-        "PHOENIX SUNS · DILLON BROOKS · 25 PTS"
-      ],
-      "star": {
-        "name": "DARIUS GARLAND",
-        "team": "LAC",
-        "line": "28 PTS",
-        "photo": "darius-garland.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401910071",
-      "label": "FINAL",
-      "away": {
-        "abbr": "NYK",
-        "name": "KNICKS",
-        "city": "NEW YORK",
-        "nick": "KNICKS",
-        "score": 117,
-        "quarters": [
-          31,
-          37,
-          22,
+          25,
+          21,
+          26,
           27
         ],
-        "primary": "#1D428A",
-        "secondary": "#F58426",
-        "fullName": "NEW YORK KNICKS"
+        "primary": "#008CA8",
+        "secondary": "#1D1060"
       },
       "home": {
-        "abbr": "CHI",
-        "name": "BULLS",
-        "city": "CHICAGO",
-        "nick": "BULLS",
-        "score": 123,
+        "abbr": "BOS",
+        "fullName": "BOSTON CELTICS",
+        "name": "CELTICS",
+        "city": "BOSTON",
+        "nick": "CELTICS",
+        "score": 105,
         "quarters": [
-          36,
-          26,
-          24,
-          37
+          23,
+          28,
+          27,
+          27
         ],
-        "primary": "#CE1141",
-        "secondary": "#000000",
-        "fullName": "CHICAGO BULLS"
+        "primary": "#008348",
+        "secondary": "#BA9653"
       },
-      "winner": "CHI",
+      "winner": "BOS",
       "margin": 6,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "CHICAGO BULLS · MATAS BUZELIS · 26 PTS",
-        "REB LEADER · KARL-ANTHONY TOWNS · 13"
+        "BOSTON CELTICS · PAUL GEORGE · 21 PTS",
+        "REB LEADER · JAYSON TATUM · 11"
       ],
       "star": {
-        "name": "JALEN BRUNSON",
-        "team": "NYK",
-        "line": "27 PTS",
-        "photo": "jalen-brunson.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401910075",
-      "label": "FINAL",
-      "away": {
-        "abbr": "UTA",
-        "name": "JAZZ",
-        "city": "UTAH",
-        "nick": "JAZZ",
-        "score": 114,
-        "quarters": [
-          18,
-          29,
-          27,
-          40
-        ],
-        "primary": "#4E008E",
-        "secondary": "#79A3DC",
-        "fullName": "UTAH JAZZ"
-      },
-      "home": {
-        "abbr": "GSW",
-        "name": "WARRIORS",
-        "city": "GOLDEN STATE",
-        "nick": "WARRIORS",
-        "score": 110,
-        "quarters": [
-          34,
-          26,
-          14,
-          36
-        ],
-        "primary": "#1D428A",
-        "secondary": "#FDB927",
-        "fullName": "GOLDEN STATE WARRIORS"
-      },
-      "winner": "UTA",
-      "margin": 4,
-      "overtime": 0,
-      "tags": [],
-      "leaders": [
-        "GOLDEN STATE WARRIORS · YAXEL LENDEBORG · 22 PTS",
-        "REB LEADER · JAXSON HAYES · 10"
-      ],
-      "star": {
-        "name": "ACE BAILEY",
-        "team": "UTA",
-        "line": "26 PTS",
+        "name": "COBY WHITE",
+        "team": "CHA",
+        "line": "25 PTS · 4 AST",
         "photo": null
       },
       "note": ""
     },
     {
-      "id": "401910074",
+      "id": "401910076",
       "label": "FINAL",
       "away": {
-        "abbr": "MIN",
-        "name": "TIMBERWOLVES",
-        "city": "MINNESOTA",
-        "nick": "TIMBERWOLVES",
-        "score": 113,
+        "abbr": "MEM",
+        "fullName": "MEMPHIS GRIZZLIES",
+        "name": "GRIZZLIES",
+        "city": "MEMPHIS",
+        "nick": "GRIZZLIES",
+        "score": 89,
         "quarters": [
+          23,
           21,
-          38,
-          28,
-          26
+          21,
+          24
         ],
-        "primary": "#266092",
-        "secondary": "#79BC43",
-        "fullName": "MINNESOTA TIMBERWOLVES"
+        "primary": "#5D76A9",
+        "secondary": "#12173F"
       },
       "home": {
-        "abbr": "POR",
-        "name": "TRAIL BLAZERS",
-        "city": "PORTLAND",
-        "nick": "TRAIL BLAZERS",
-        "score": 104,
+        "abbr": "DET",
+        "fullName": "DETROIT PISTONS",
+        "name": "PISTONS",
+        "city": "DETROIT",
+        "nick": "PISTONS",
+        "score": 97,
         "quarters": [
+          23,
+          15,
           29,
-          30,
-          27,
-          18
+          30
         ],
-        "primary": "#E03A3E",
-        "secondary": "#000000",
-        "fullName": "PORTLAND TRAIL BLAZERS"
+        "primary": "#1D428A",
+        "secondary": "#C8102E"
       },
-      "winner": "MIN",
-      "margin": 9,
+      "winner": "DET",
+      "margin": 8,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "MINNESOTA TIMBERWOLVES · JONATHAN KUMINGA · 20 PTS",
-        "REB LEADER · DENI AVDIJA · 15"
+        "MEMPHIS GRIZZLIES · TY JEROME · 17 PTS",
+        "REB LEADER · CEDRIC COWARD · 10"
       ],
       "star": {
-        "name": "TOUMANI CAMARA",
-        "team": "POR",
-        "line": "26 PTS",
+        "name": "DANISS JENKINS",
+        "team": "DET",
+        "line": "24 PTS",
+        "photo": null
+      },
+      "note": ""
+    },
+    {
+      "id": "401910080",
+      "label": "FINAL",
+      "away": {
+        "abbr": "NYK",
+        "fullName": "NEW YORK KNICKS",
+        "name": "KNICKS",
+        "city": "NEW YORK",
+        "nick": "KNICKS",
+        "score": 103,
+        "quarters": [
+          36,
+          17,
+          30,
+          20
+        ],
+        "primary": "#1D428A",
+        "secondary": "#F58426"
+      },
+      "home": {
+        "abbr": "MIL",
+        "fullName": "MILWAUKEE BUCKS",
+        "name": "BUCKS",
+        "city": "MILWAUKEE",
+        "nick": "BUCKS",
+        "score": 114,
+        "quarters": [
+          27,
+          29,
+          32,
+          26
+        ],
+        "primary": "#00471B",
+        "secondary": "#EEE1C6"
+      },
+      "winner": "MIL",
+      "margin": 11,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "NEW YORK KNICKS · OG ANUNOBY · 20 PTS",
+        "REB LEADER · KEL'EL WARE · 13"
+      ],
+      "star": {
+        "name": "KYLE KUZMA",
+        "team": "MIL",
+        "line": "23 PTS",
         "photo": null
       },
       "note": ""
     }
   ],
   "potn": {
-    "first": "SCOTTIE",
-    "last": "BARNES",
-    "team": "TORONTO RAPTORS",
-    "colour": "#ec89a2",
-    "teamAbbr": "TOR",
-    "teamPrimary": "#D91244",
-    "teamSecondary": "#000000",
-    "photo": "scottie-barnes.png",
-    "note": "TORONTO RAPTORS WIN 119-114",
+    "first": "LUKA",
+    "last": "DONCIC",
+    "team": "LOS ANGELES LAKERS",
+    "colour": "#aa92c1",
+    "teamAbbr": "LAL",
+    "teamPrimary": "#552583",
+    "teamSecondary": "#FDB927",
+    "photo": "luka-doncic.png",
+    "note": "LOS ANGELES LAKERS WIN 129-123",
     "stats": [
       {
         "k": "PTS",
-        "v": 39
+        "v": 45
+      },
+      {
+        "k": "REB",
+        "v": 12
       },
       {
         "k": "AST",
-        "v": 9
+        "v": 11
       }
     ]
   },
   "facts": [
-    "ROCKETS beat RAPTORS 119-114; SCOTTIE BARNES had 39 PTS · 9 AST.",
-    "PACERS beat CAVALIERS 124-107; PASCAL SIAKAM had 38 PTS.",
-    "76ERS beat GRIZZLIES 103-97; TYRESE MAXEY had 29 PTS.",
-    "HEAT beat HAWKS 105-100; JALEN JOHNSON had 29 PTS · 7 AST.",
-    "CLIPPERS beat SUNS 104-94; DARIUS GARLAND had 28 PTS.",
-    "BULLS beat KNICKS 123-117; JALEN BRUNSON had 27 PTS.",
-    "JAZZ beat WARRIORS 114-110; ACE BAILEY had 26 PTS.",
-    "TIMBERWOLVES beat TRAIL BLAZERS 113-104; TOUMANI CAMARA had 26 PTS."
+    "LAKERS beat PELICANS 129-123; LUKA DONCIC had 45 PTS · 12 REB · 11 AST.",
+    "TIMBERWOLVES beat CLIPPERS 124-122; BONES HYLAND had 32 PTS.",
+    "76ERS beat NUGGETS 119-103; JAMAL MURRAY had 39 PTS.",
+    "NETS beat THUNDER 119-111; MICHAEL PORTER JR. had 35 PTS.",
+    "SPURS beat RAPTORS 120-109; VICTOR WEMBANYAMA had 34 PTS · 11 REB · 5 AST.",
+    "SUNS beat KINGS 116-101; DEVIN BOOKER had 31 PTS.",
+    "MAGIC beat MAVERICKS 104-96; COOPER FLAGG had 28 PTS · 8 REB · 10 AST.",
+    "PACERS beat HAWKS 127-119; JALEN JOHNSON had 26 PTS · 8 REB.",
+    "CELTICS beat HORNETS 105-99; COBY WHITE had 25 PTS · 4 AST.",
+    "PISTONS beat GRIZZLIES 97-89; DANISS JENKINS had 24 PTS.",
+    "BUCKS beat KNICKS 114-103; KYLE KUZMA had 23 PTS."
   ]
 }
