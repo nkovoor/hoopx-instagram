@@ -1,21 +1,56 @@
 {
   "etDate": "2026-12-02",
   "type": "game-winner",
-  "player": { "name": "Bones Hyland", "team": "MIN" },
-  "hook": { "line1": "BONES HYLAND WINS IT", "line2": "FROM 24 DOWN", "tag": "124-122" },
+  "player": {
+    "name": "Bones Hyland",
+    "team": "MIN"
+  },
+  "hook": {
+    "line1": "BONES HYLAND WINS IT",
+    "line2": "FROM 24 DOWN",
+    "tag": "124-122"
+  },
   "caption": "Bones Hyland scored a season-high 32 points and hit the winner with 0.6 seconds left as the Minnesota Timberwolves came back from 24 down to beat the LA Clippers 124-122.",
   "storyLine": "BONES HYLAND CALLED GAME",
   "beats": [
-    { "kind": "text", "text": "DOWN 24", "caption": "The Minnesota Timberwolves trailed the LA Clippers by 24 points in the second quarter." },
-    { "kind": "stat", "value": "32 PTS", "label": "BONES HYLAND SEASON HIGH", "caption": "Bones Hyland scored a season-high 32 points to lead the comeback." },
-    { "kind": "stat", "value": "8", "label": "THREES, A CAREER BEST", "caption": "Bones Hyland made a career-best eight three-pointers." },
-    { "kind": "moment", "clock": "0.6", "score": "124-122", "text": "BONES HYLAND GAME-WINNER", "caption": "With the game tied at 122, Bones Hyland hit a baseline jumper with 0.6 seconds left." },
-    { "kind": "payoff", "text": "24-POINT COMEBACK", "caption": "The Minnesota Timberwolves won 124-122, their 13th victory in their past 16 games." }
+    {
+      "kind": "text",
+      "text": "DOWN 24",
+      "caption": "The Minnesota Timberwolves trailed the LA Clippers by 24 points in the second quarter."
+    },
+    {
+      "kind": "stat",
+      "value": "32 PTS",
+      "label": "BONES HYLAND SEASON HIGH",
+      "caption": "Bones Hyland led the comeback with a season-high 32 points and a career-best eight three-pointers."
+    },
+    {
+      "kind": "quarters",
+      "gameId": "401910084",
+      "caption": "The Minnesota Timberwolves outscored the LA Clippers 42-26 in the third quarter and 32-23 in the fourth."
+    },
+    {
+      "kind": "payoff",
+      "text": "GAME-WINNER AT 0.6",
+      "caption": "Tied at 122, Bones Hyland hit a baseline jumper with 0.6 seconds left to win it 124-122."
+    }
   ],
   "sources": [
-    { "claim": "Timberwolves overcame a 24-point second-quarter deficit to beat the Clippers 124-122", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" },
-    { "claim": "Bones Hyland scored a season-high 32 points with a career-best eight three-pointers", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" },
-    { "claim": "Game tied at 122 with 19.7 seconds left; Hyland made a baseline jumper with 0.6 seconds left", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" },
-    { "claim": "Minnesota has won 13 of its past 16 games", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" }
+    {
+      "claim": "Timberwolves overcame a 24-point second-quarter deficit to beat the Clippers 124-122",
+      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
+    },
+    {
+      "claim": "Bones Hyland scored a season-high 32 points with a career-best eight three-pointers",
+      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
+    },
+    {
+      "claim": "Game tied at 122 with 19.7 seconds left; Hyland made a baseline jumper with 0.6 seconds left",
+      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
+    },
+    {
+      "claim": "Quarter scores MIN 19-31-42-32, LAC 36-37-26-23 (data/night.json); Minnesota outscored LA 42-26 in the third",
+      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
+    }
   ]
 }
