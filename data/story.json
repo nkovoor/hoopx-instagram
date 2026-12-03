@@ -1,61 +1,21 @@
 {
-  "etDate": "2026-12-01",
-  "type": "comeback",
-  "player": {
-    "name": "Ace Bailey",
-    "team": "UTA"
-  },
-  "hook": {
-    "line1": "JAZZ RALLY FROM 21 DOWN",
-    "line2": "ACE BAILEY SEASON-HIGH 26",
-    "tag": "114-110"
-  },
-  "caption": "Utah trailed Golden State by 21 in the second quarter, then stormed back behind a season-high 26 from Ace Bailey to win 114-110 and end the Warriors' nine-game home winning streak.",
-  "storyLine": "JAZZ STUN THE WARRIORS",
+  "etDate": "2026-12-02",
+  "type": "game-winner",
+  "player": { "name": "Bones Hyland", "team": "MIN" },
+  "hook": { "line1": "BONES HYLAND WINS IT", "line2": "FROM 24 DOWN", "tag": "124-122" },
+  "caption": "Bones Hyland scored a season-high 32 points and hit the winner with 0.6 seconds left as the Minnesota Timberwolves came back from 24 down to beat the LA Clippers 124-122.",
+  "storyLine": "BONES HYLAND CALLED GAME",
   "beats": [
-    {
-      "kind": "text",
-      "text": "DOWN 21",
-      "caption": "The Utah Jazz trailed the Golden State Warriors 52-31 in the second quarter in San Francisco."
-    },
-    {
-      "kind": "stat",
-      "value": "26 PTS",
-      "label": "ACE BAILEY SEASON HIGH",
-      "caption": "Ace Bailey scored a season-high 26 points to lead Utah."
-    },
-    {
-      "kind": "stat",
-      "value": "40",
-      "label": "JAZZ FOURTH QUARTER",
-      "caption": "Utah poured in 40 points in the fourth quarter while holding Golden State to 36."
-    },
-    {
-      "kind": "quarters",
-      "caption": "The Warriors won the first quarter 34-18, but Utah outscored them 27-14 in the third and 40-36 in the fourth."
-    },
-    {
-      "kind": "payoff",
-      "text": "9 STRAIGHT ENDED",
-      "caption": "The Utah Jazz won 114-110 and ended the Golden State Warriors' nine-game home winning streak."
-    }
+    { "kind": "text", "text": "DOWN 24", "caption": "The Minnesota Timberwolves trailed the LA Clippers by 24 points in the second quarter." },
+    { "kind": "stat", "value": "32 PTS", "label": "BONES HYLAND SEASON HIGH", "caption": "Bones Hyland scored a season-high 32 points to lead the comeback." },
+    { "kind": "stat", "value": "8", "label": "THREES, A CAREER BEST", "caption": "Bones Hyland made a career-best eight three-pointers." },
+    { "kind": "moment", "clock": "0.6", "score": "124-122", "text": "BONES HYLAND GAME-WINNER", "caption": "With the game tied at 122, Bones Hyland hit a baseline jumper with 0.6 seconds left." },
+    { "kind": "payoff", "text": "24-POINT COMEBACK", "caption": "The Minnesota Timberwolves won 124-122, their 13th victory in their past 16 games." }
   ],
   "sources": [
-    {
-      "claim": "Jazz trailed by 21 (52-31) and rallied to win 114-110",
-      "url": "https://www.theticket.com/2026/12/01/ace-bailey-helps-jazz-rally-from-down-21-to-end-warriors-home-win-streak/"
-    },
-    {
-      "claim": "Ace Bailey scored a season-high 26 points",
-      "url": "https://www.theticket.com/2026/12/01/ace-bailey-helps-jazz-rally-from-down-21-to-end-warriors-home-win-streak/"
-    },
-    {
-      "claim": "Warriors' nine-game home winning streak ended",
-      "url": "https://www.theticket.com/2026/12/01/ace-bailey-helps-jazz-rally-from-down-21-to-end-warriors-home-win-streak/"
-    },
-    {
-      "claim": "Quarter scores UTA 18-29-27-40, GSW 34-26-14-36; final 114-110",
-      "url": "https://www.espn.com/nba/scoreboard/_/date/20261201"
-    }
+    { "claim": "Timberwolves overcame a 24-point second-quarter deficit to beat the Clippers 124-122", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" },
+    { "claim": "Bones Hyland scored a season-high 32 points with a career-best eight three-pointers", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" },
+    { "claim": "Game tied at 122 with 19.7 seconds left; Hyland made a baseline jumper with 0.6 seconds left", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" },
+    { "claim": "Minnesota has won 13 of its past 16 games", "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/" }
   ]
 }
