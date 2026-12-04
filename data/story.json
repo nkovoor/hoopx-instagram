@@ -1,56 +1,42 @@
 {
-  "etDate": "2026-12-02",
-  "type": "game-winner",
-  "player": {
-    "name": "Bones Hyland",
-    "team": "MIN"
-  },
-  "hook": {
-    "line1": "BONES HYLAND WINS IT",
-    "line2": "FROM 24 DOWN",
-    "tag": "124-122"
-  },
-  "caption": "Bones Hyland scored a season-high 32 points and hit the winner with 0.6 seconds left as the Minnesota Timberwolves came back from 24 down to beat the LA Clippers 124-122.",
-  "storyLine": "BONES HYLAND CALLED GAME",
+  "etDate": "2026-12-03",
+  "type": "milestone",
+  "player": { "name": "Klay Thompson", "team": "MIA" },
+  "hook": { "line1": "KLAY THOMPSON", "line2": "PASSES RAY ALLEN", "tag": "NO. 3 ALL-TIME IN THREES" },
+  "caption": "Klay Thompson passed Ray Allen for third on the NBA's career three-pointers list as the Miami Heat rallied from 16 down to beat the Washington Wizards 125-121.",
+  "storyLine": "KLAY THOMPSON PASSES RAY ALLEN",
   "beats": [
     {
       "kind": "text",
-      "text": "DOWN 24",
-      "caption": "The Minnesota Timberwolves trailed the LA Clippers by 24 points in the second quarter."
+      "text": "HISTORY IN MIAMI",
+      "caption": "Klay Thompson of the Miami Heat started the night chasing Ray Allen on the career three-pointers list."
     },
     {
       "kind": "stat",
-      "value": "32 PTS",
-      "label": "BONES HYLAND SEASON HIGH",
-      "caption": "Bones Hyland led the comeback with a season-high 32 points and a career-best eight three-pointers."
+      "value": "2,974",
+      "label": "KLAY THOMPSON CAREER THREES",
+      "caption": "With 7:16 left in the third quarter, Klay Thompson hit from the right wing to pass Ray Allen."
     },
     {
-      "kind": "quarters",
-      "gameId": "401910084",
-      "caption": "The Minnesota Timberwolves outscored the LA Clippers 42-26 in the third quarter and 32-23 in the fourth."
+      "kind": "ladder",
+      "rows": [
+        { "rank": 1, "name": "STEPHEN CURRY", "value": "4,291" },
+        { "rank": 2, "name": "JAMES HARDEN", "value": "3,442" },
+        { "rank": 4, "name": "RAY ALLEN", "value": "2,973", "fallsTo": 3 },
+        { "rank": 3, "name": "KLAY THOMPSON", "value": "2,974", "climbsTo": 2 }
+      ],
+      "caption": "Only Stephen Curry and James Harden have made more three-pointers than Klay Thompson."
     },
     {
       "kind": "payoff",
-      "text": "GAME-WINNER AT 0.6",
-      "caption": "Tied at 122, Bones Hyland hit a baseline jumper with 0.6 seconds left to win it 124-122."
+      "text": "HEAT WIN 125-121",
+      "caption": "The Miami Heat rallied from 16 points down to beat the Washington Wizards on Klay Thompson's big night."
     }
   ],
   "sources": [
-    {
-      "claim": "Timberwolves overcame a 24-point second-quarter deficit to beat the Clippers 124-122",
-      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
-    },
-    {
-      "claim": "Bones Hyland scored a season-high 32 points with a career-best eight three-pointers",
-      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
-    },
-    {
-      "claim": "Game tied at 122 with 19.7 seconds left; Hyland made a baseline jumper with 0.6 seconds left",
-      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
-    },
-    {
-      "claim": "Quarter scores MIN 19-31-42-32, LAC 36-37-26-23 (data/night.json); Minnesota outscored LA 42-26 in the third",
-      "url": "https://www.kmjnow.com/2026/12/02/bones-hyland-32-points-hits-game-winner-as-wolves-edge-clippers/"
-    }
+    { "claim": "Klay Thompson passed Ray Allen for third on the career three-pointers list on December 3, 2026, with 7:16 left in the third quarter, from the right wing", "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers" },
+    { "claim": "The shot gave Klay Thompson 2,974 career threes, one more than Ray Allen (2,973)", "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers" },
+    { "claim": "Stephen Curry ranks first (4,291) and James Harden second (3,442)", "url": "https://www.cbsnews.com/miami/news/klay-thompson-passes-ray-allen-for-3rd-on-nbas-career-3-pointers-list/" },
+    { "claim": "The Miami Heat rallied from 16 points down to beat the Washington Wizards 125-121", "url": "https://www.espn.com/nba/recap?gameId=401910086" }
   ]
 }
