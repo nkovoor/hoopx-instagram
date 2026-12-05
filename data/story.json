@@ -1,42 +1,37 @@
 {
-  "etDate": "2026-12-03",
+  "etDate": "2026-12-04",
   "type": "milestone",
-  "player": { "name": "Klay Thompson", "team": "MIA" },
-  "hook": { "line1": "KLAY THOMPSON", "line2": "PASSES RAY ALLEN", "tag": "NO. 3 ALL-TIME IN THREES" },
-  "caption": "Klay Thompson passed Ray Allen for third on the NBA's career three-pointers list as the Miami Heat rallied from 16 down to beat the Washington Wizards 125-121.",
-  "storyLine": "KLAY THOMPSON PASSES RAY ALLEN",
+  "player": { "name": "Cooper Flagg", "team": "DAL" },
+  "hook": { "line1": "COOPER FLAGG", "line2": "2,000 CAREER POINTS", "tag": "ONLY LEBRON JAMES DID IT YOUNGER" },
+  "caption": "Cooper Flagg scored 38 points and became the second-youngest player in NBA history to reach 2,000 career points, but the San Antonio Spurs held off the Dallas Mavericks 129-122 in the NBA Cup quarterfinals.",
+  "storyLine": "COOPER FLAGG JOINS LEBRON JAMES",
   "beats": [
     {
       "kind": "text",
-      "text": "HISTORY IN MIAMI",
-      "caption": "Klay Thompson of the Miami Heat started the night chasing Ray Allen on the career three-pointers list."
+      "text": "HISTORY IN DALLAS",
+      "caption": "Cooper Flagg and the Dallas Mavericks met the San Antonio Spurs in the NBA Cup quarterfinals."
     },
     {
       "kind": "stat",
-      "value": "2,974",
-      "label": "KLAY THOMPSON CAREER THREES",
-      "caption": "With 7:16 left in the third quarter, Klay Thompson hit from the right wing to pass Ray Allen."
+      "value": "38",
+      "label": "COOPER FLAGG POINTS",
+      "caption": "Cooper Flagg scored 38 points and joined LeBron James as the only teenagers with 2,000 career points."
     },
     {
-      "kind": "ladder",
-      "rows": [
-        { "rank": 1, "name": "STEPHEN CURRY", "value": "4,291" },
-        { "rank": 2, "name": "JAMES HARDEN", "value": "3,442" },
-        { "rank": 4, "name": "RAY ALLEN", "value": "2,973", "fallsTo": 3 },
-        { "rank": 3, "name": "KLAY THOMPSON", "value": "2,974", "climbsTo": 2 }
-      ],
-      "caption": "Only Stephen Curry and James Harden have made more three-pointers than Klay Thompson."
+      "kind": "quarters",
+      "gameId": "401909451",
+      "caption": "The San Antonio Spurs led by 14 after three quarters, then the Dallas Mavericks tied it at 108."
     },
     {
       "kind": "payoff",
-      "text": "HEAT WIN 125-121",
-      "caption": "The Miami Heat rallied from 16 points down to beat the Washington Wizards on Klay Thompson's big night."
+      "text": "SPURS WIN 129-122",
+      "caption": "Victor Wembanyama's 40 points helped the San Antonio Spurs advance despite Cooper Flagg's milestone night."
     }
   ],
   "sources": [
-    { "claim": "Klay Thompson passed Ray Allen for third on the career three-pointers list on December 3, 2026, with 7:16 left in the third quarter, from the right wing", "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers" },
-    { "claim": "The shot gave Klay Thompson 2,974 career threes, one more than Ray Allen (2,973)", "url": "https://www.espn.com/nba/story/_/id/50680914/klay-thompson-passes-ray-allen-3rd-career-3-pointers" },
-    { "claim": "Stephen Curry ranks first (4,291) and James Harden second (3,442)", "url": "https://www.cbsnews.com/miami/news/klay-thompson-passes-ray-allen-for-3rd-on-nbas-career-3-pointers-list/" },
-    { "claim": "The Miami Heat rallied from 16 points down to beat the Washington Wizards 125-121", "url": "https://www.espn.com/nba/recap?gameId=401910086" }
+    { "claim": "Cooper Flagg had 38 points and joined LeBron James as the only teenagers to score 2,000 career points", "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game" },
+    { "claim": "Cooper Flagg is the second-youngest player in NBA history to reach 2,000 career points; only LeBron James was younger", "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4" },
+    { "claim": "The San Antonio Spurs led 100-86 after three quarters and the game was tied at 108 with 4:46 remaining", "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game" },
+    { "claim": "The San Antonio Spurs beat the Dallas Mavericks 129-122 behind Victor Wembanyama's 40 points and advanced to the NBA Cup semifinals", "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4" }
   ]
 }
