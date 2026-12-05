@@ -1,195 +1,144 @@
 {
   "status": "ok",
-  "etDate": "2026-12-03",
-  "dateLabel": "THURSDAY · DECEMBER 3",
+  "etDate": "2026-12-04",
+  "dateLabel": "FRIDAY · DECEMBER 4",
   "seasonType": 2,
   "mode": "hype",
-  "flags": [],
+  "flags": [
+    "40-plus"
+  ],
   "pendingGames": 0,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
-    "line1": "ANTETOKOUNMPO",
-    "line2": "29 PTS · 13 REB",
-    "sub": "3 GAMES · 3 FINALS"
+    "line1": "WEMBANYAMA",
+    "line2": "40 PTS",
+    "sub": "NBA CUP - QUARTERFINALS"
   },
   "games": [
     {
-      "id": "401910086",
+      "id": "401909451",
       "label": "FINAL",
       "away": {
-        "abbr": "WAS",
-        "fullName": "WASHINGTON WIZARDS",
-        "name": "WIZARDS",
-        "city": "WASHINGTON",
-        "nick": "WIZARDS",
-        "score": 121,
+        "abbr": "SAS",
+        "fullName": "SAN ANTONIO SPURS",
+        "name": "SPURS",
+        "city": "SAN ANTONIO",
+        "nick": "SPURS",
+        "score": 129,
         "quarters": [
-          25,
+          34,
+          29,
           37,
-          26,
-          33
+          29
         ],
-        "primary": "#E31837",
-        "secondary": "#002B5C"
+        "primary": "#000000",
+        "secondary": "#C4CED4"
       },
       "home": {
-        "abbr": "MIA",
-        "fullName": "MIAMI HEAT",
-        "name": "HEAT",
-        "city": "MIAMI",
-        "nick": "HEAT",
-        "score": 125,
+        "abbr": "DAL",
+        "fullName": "DALLAS MAVERICKS",
+        "name": "MAVERICKS",
+        "city": "DALLAS",
+        "nick": "MAVERICKS",
+        "score": 122,
+        "quarters": [
+          33,
+          15,
+          38,
+          36
+        ],
+        "primary": "#0064B1",
+        "secondary": "#BBC4CA"
+      },
+      "winner": "SAS",
+      "margin": 7,
+      "overtime": 0,
+      "tags": [
+        "40-plus"
+      ],
+      "leaders": [
+        "DALLAS MAVERICKS · COOPER FLAGG · 38 PTS",
+        "REB LEADER · DANIEL GAFFORD · 11"
+      ],
+      "star": {
+        "name": "VICTOR WEMBANYAMA",
+        "team": "SAS",
+        "line": "40 PTS",
+        "photo": "victor-wembanyama.png"
+      },
+      "note": "NBA CUP - QUARTERFINALS"
+    },
+    {
+      "id": "401909450",
+      "label": "FINAL",
+      "away": {
+        "abbr": "PHI",
+        "fullName": "PHILADELPHIA 76ERS",
+        "name": "76ERS",
+        "city": "PHILADELPHIA",
+        "nick": "76ERS",
+        "score": 98,
+        "quarters": [
+          28,
+          31,
+          23,
+          16
+        ],
+        "primary": "#1D428A",
+        "secondary": "#E01234"
+      },
+      "home": {
+        "abbr": "ATL",
+        "fullName": "ATLANTA HAWKS",
+        "name": "HAWKS",
+        "city": "ATLANTA",
+        "nick": "HAWKS",
+        "score": 107,
         "quarters": [
           28,
           23,
-          32,
-          42
+          26,
+          30
         ],
-        "primary": "#98002E",
-        "secondary": "#000000"
+        "primary": "#C8102E",
+        "secondary": "#FDB927"
       },
-      "winner": "MIA",
-      "margin": 4,
-      "overtime": 0,
-      "tags": [],
-      "leaders": [
-        "WASHINGTON WIZARDS · KYSHAWN GEORGE · 28 PTS",
-        "REB LEADER · AJ DYBANTSA · 14"
-      ],
-      "star": {
-        "name": "GIANNIS ANTETOKOUNMPO",
-        "team": "MIA",
-        "line": "29 PTS · 13 REB",
-        "photo": "giannis-antetokounmpo.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401910089",
-      "label": "FINAL",
-      "away": {
-        "abbr": "UTA",
-        "fullName": "UTAH JAZZ",
-        "name": "JAZZ",
-        "city": "UTAH",
-        "nick": "JAZZ",
-        "score": 109,
-        "quarters": [
-          23,
-          29,
-          24,
-          33
-        ],
-        "primary": "#4E008E",
-        "secondary": "#79A3DC"
-      },
-      "home": {
-        "abbr": "POR",
-        "fullName": "PORTLAND TRAIL BLAZERS",
-        "name": "TRAIL BLAZERS",
-        "city": "PORTLAND",
-        "nick": "TRAIL BLAZERS",
-        "score": 118,
-        "quarters": [
-          13,
-          40,
-          33,
-          32
-        ],
-        "primary": "#E03A3E",
-        "secondary": "#000000"
-      },
-      "winner": "POR",
+      "winner": "ATL",
       "margin": 9,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "UTAH JAZZ · DARRYN PETERSON · 22 PTS",
-        "REB LEADER · DONOVAN CLINGAN · 14"
+        "ATLANTA HAWKS · JALEN JOHNSON · 23 PTS",
+        "REB LEADER · DYSON DANIELS · 10"
       ],
       "star": {
-        "name": "DENI AVDIJA",
-        "team": "POR",
-        "line": "27 PTS · 10 AST",
-        "photo": "deni-avdija.png"
+        "name": "LEBRON JAMES",
+        "team": "PHI",
+        "line": "28 PTS",
+        "photo": "lebron-james.png"
       },
-      "note": ""
-    },
-    {
-      "id": "401910087",
-      "label": "FINAL",
-      "away": {
-        "abbr": "CLE",
-        "fullName": "CLEVELAND CAVALIERS",
-        "name": "CAVALIERS",
-        "city": "CLEVELAND",
-        "nick": "CAVALIERS",
-        "score": 116,
-        "quarters": [
-          26,
-          32,
-          27,
-          31
-        ],
-        "primary": "#860038",
-        "secondary": "#BC945C"
-      },
-      "home": {
-        "abbr": "CHI",
-        "fullName": "CHICAGO BULLS",
-        "name": "BULLS",
-        "city": "CHICAGO",
-        "nick": "BULLS",
-        "score": 104,
-        "quarters": [
-          23,
-          31,
-          24,
-          26
-        ],
-        "primary": "#CE1141",
-        "secondary": "#000000"
-      },
-      "winner": "CLE",
-      "margin": 12,
-      "overtime": 0,
-      "tags": [],
-      "leaders": [
-        "CHICAGO BULLS · BUDDY HIELD · 17 PTS"
-      ],
-      "star": {
-        "name": "JARRETT ALLEN",
-        "team": "CLE",
-        "line": "22 PTS · 12 REB",
-        "photo": null
-      },
-      "note": ""
+      "note": "NBA CUP - QUARTERFINALS"
     }
   ],
   "potn": {
-    "first": "GIANNIS",
-    "last": "ANTETOKOUNMPO",
-    "team": "MIAMI HEAT",
-    "colour": "#cc8097",
-    "teamAbbr": "MIA",
-    "teamPrimary": "#98002E",
-    "teamSecondary": "#000000",
-    "photo": "giannis-antetokounmpo.png",
-    "note": "MIAMI HEAT WIN 125-121",
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAN ANTONIO SPURS",
+    "colour": "#808080",
+    "teamAbbr": "SAS",
+    "teamPrimary": "#000000",
+    "teamSecondary": "#C4CED4",
+    "photo": "victor-wembanyama.png",
+    "note": "NBA CUP - QUARTERFINALS",
     "stats": [
       {
         "k": "PTS",
-        "v": 29
-      },
-      {
-        "k": "REB",
-        "v": 13
+        "v": 40
       }
     ]
   },
   "facts": [
-    "HEAT beat WIZARDS 125-121; GIANNIS ANTETOKOUNMPO had 29 PTS · 13 REB.",
-    "TRAIL BLAZERS beat JAZZ 118-109; DENI AVDIJA had 27 PTS · 10 AST.",
-    "CAVALIERS beat BULLS 116-104; JARRETT ALLEN had 22 PTS · 12 REB."
+    "SPURS beat MAVERICKS 129-122; VICTOR WEMBANYAMA had 40 PTS.",
+    "HAWKS beat 76ERS 107-98; LEBRON JAMES had 28 PTS."
   ]
 }
