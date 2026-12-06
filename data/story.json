@@ -1,37 +1,37 @@
 {
-  "etDate": "2026-12-04",
-  "type": "milestone",
-  "player": { "name": "Cooper Flagg", "team": "DAL" },
-  "hook": { "line1": "COOPER FLAGG", "line2": "2,000 CAREER POINTS", "tag": "ONLY LEBRON JAMES DID IT YOUNGER" },
-  "caption": "Cooper Flagg scored 38 points and became the second-youngest player in NBA history to reach 2,000 career points, but the San Antonio Spurs held off the Dallas Mavericks 129-122 in the NBA Cup quarterfinals.",
-  "storyLine": "COOPER FLAGG JOINS LEBRON JAMES",
+  "etDate": "2026-12-05",
+  "type": "comeback",
+  "player": { "name": "Jayson Tatum", "team": "BOS" },
+  "hook": { "line1": "JAYSON TATUM", "line2": "CELTICS FLIP THE GAME", "tag": "THIRD QUARTER TAKEOVER" },
+  "caption": "Jayson Tatum had 27 points, 6 rebounds and 6 assists as the Boston Celtics erased a 10-point deficit with a huge third quarter and beat the Detroit Pistons 117-103 to reach the NBA Cup semifinals.",
+  "storyLine": "CELTICS FLIP THE SCRIPT",
   "beats": [
     {
       "kind": "text",
-      "text": "HISTORY IN DALLAS",
-      "caption": "Cooper Flagg and the Dallas Mavericks met the San Antonio Spurs in the NBA Cup quarterfinals."
+      "text": "BOSTON TRAILED",
+      "caption": "The Boston Celtics fell behind the Detroit Pistons by 10 in the NBA Cup quarterfinals."
     },
     {
       "kind": "stat",
-      "value": "38",
-      "label": "COOPER FLAGG POINTS",
-      "caption": "Cooper Flagg scored 38 points and joined LeBron James as the only teenagers with 2,000 career points."
+      "value": "27",
+      "label": "JAYSON TATUM POINTS",
+      "caption": "Jayson Tatum scored 27 points with 6 rebounds and 6 assists, adjusting to every Detroit Pistons look."
     },
     {
       "kind": "quarters",
-      "gameId": "401909451",
-      "caption": "The San Antonio Spurs led by 14 after three quarters, then the Dallas Mavericks tied it at 108."
+      "gameId": "401909452",
+      "caption": "The Boston Celtics outscored the Detroit Pistons 38-23 in the third quarter to take control."
     },
     {
       "kind": "payoff",
-      "text": "SPURS WIN 129-122",
-      "caption": "Victor Wembanyama's 40 points helped the San Antonio Spurs advance despite Cooper Flagg's milestone night."
+      "text": "CELTICS WIN 117-103",
+      "caption": "The Boston Celtics advance to play the Atlanta Hawks in the NBA Cup semifinals on Tuesday."
     }
   ],
   "sources": [
-    { "claim": "Cooper Flagg had 38 points and joined LeBron James as the only teenagers to score 2,000 career points", "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game" },
-    { "claim": "Cooper Flagg is the second-youngest player in NBA history to reach 2,000 career points; only LeBron James was younger", "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4" },
-    { "claim": "The San Antonio Spurs led 100-86 after three quarters and the game was tied at 108 with 4:46 remaining", "url": "https://www.nba.com/mavs/news/wembanyama-finish-with-40-points-as-spurs-defeat-mavs-129-122-in-emirates-nba-cup-game" },
-    { "claim": "The San Antonio Spurs beat the Dallas Mavericks 129-122 behind Victor Wembanyama's 40 points and advanced to the NBA Cup semifinals", "url": "https://www.nba.com/news/emirates-nba-cup-2026-live-updates-quarterfinals-december-4" }
+    { "claim": "Celtics overcame a 10-point deficit with a strong second half to beat the Pistons 117-103", "url": "https://www.centraloregondaily.com/sports/nba-cup-winners-losers-jayson-tatum-celtics-beat-pistons-to-reach-semifinals/article_bd060639-c580-55a1-b44a-1a8fef0b0cb0.html" },
+    { "claim": "Jayson Tatum finished with 27 points, 6 rebounds and 6 assists and adjusted to Detroit's defensive looks", "url": "https://www.centraloregondaily.com/sports/nba-cup-winners-losers-jayson-tatum-celtics-beat-pistons-to-reach-semifinals/article_bd060639-c580-55a1-b44a-1a8fef0b0cb0.html" },
+    { "claim": "Boston erupted in the third quarter, outscoring Detroit by 15, and led 66-44 in second-half scoring", "url": "https://www.centraloregondaily.com/sports/nba-cup-winners-losers-jayson-tatum-celtics-beat-pistons-to-reach-semifinals/article_bd060639-c580-55a1-b44a-1a8fef0b0cb0.html" },
+    { "claim": "Celtics beat Pistons 117-103 and play the Atlanta Hawks in the semifinals Tuesday", "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates" }
   ]
 }
