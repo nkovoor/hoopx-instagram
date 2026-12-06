@@ -1,144 +1,140 @@
 {
   "status": "ok",
-  "etDate": "2026-12-04",
-  "dateLabel": "FRIDAY · DECEMBER 4",
+  "etDate": "2026-12-05",
+  "dateLabel": "SATURDAY · DECEMBER 5",
   "seasonType": 2,
   "mode": "hype",
-  "flags": [
-    "40-plus"
-  ],
+  "flags": [],
   "pendingGames": 0,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
-    "line1": "WEMBANYAMA",
-    "line2": "40 PTS",
+    "line1": "TATUM",
+    "line2": "27 PTS",
     "sub": "NBA CUP - QUARTERFINALS"
   },
   "games": [
     {
-      "id": "401909451",
+      "id": "401909452",
       "label": "FINAL",
       "away": {
-        "abbr": "SAS",
-        "fullName": "SAN ANTONIO SPURS",
-        "name": "SPURS",
-        "city": "SAN ANTONIO",
-        "nick": "SPURS",
-        "score": 129,
+        "abbr": "BOS",
+        "fullName": "BOSTON CELTICS",
+        "name": "CELTICS",
+        "city": "BOSTON",
+        "nick": "CELTICS",
+        "score": 117,
         "quarters": [
-          34,
-          29,
-          37,
-          29
+          25,
+          26,
+          38,
+          28
         ],
-        "primary": "#000000",
-        "secondary": "#C4CED4"
+        "primary": "#008348",
+        "secondary": "#BA9653"
       },
       "home": {
-        "abbr": "DAL",
-        "fullName": "DALLAS MAVERICKS",
-        "name": "MAVERICKS",
-        "city": "DALLAS",
-        "nick": "MAVERICKS",
-        "score": 122,
-        "quarters": [
-          33,
-          15,
-          38,
-          36
-        ],
-        "primary": "#0064B1",
-        "secondary": "#BBC4CA"
-      },
-      "winner": "SAS",
-      "margin": 7,
-      "overtime": 0,
-      "tags": [
-        "40-plus"
-      ],
-      "leaders": [
-        "DALLAS MAVERICKS · COOPER FLAGG · 38 PTS",
-        "REB LEADER · DANIEL GAFFORD · 11"
-      ],
-      "star": {
-        "name": "VICTOR WEMBANYAMA",
-        "team": "SAS",
-        "line": "40 PTS",
-        "photo": "victor-wembanyama.png"
-      },
-      "note": "NBA CUP - QUARTERFINALS"
-    },
-    {
-      "id": "401909450",
-      "label": "FINAL",
-      "away": {
-        "abbr": "PHI",
-        "fullName": "PHILADELPHIA 76ERS",
-        "name": "76ERS",
-        "city": "PHILADELPHIA",
-        "nick": "76ERS",
-        "score": 98,
+        "abbr": "DET",
+        "fullName": "DETROIT PISTONS",
+        "name": "PISTONS",
+        "city": "DETROIT",
+        "nick": "PISTONS",
+        "score": 103,
         "quarters": [
           28,
           31,
           23,
-          16
+          21
         ],
         "primary": "#1D428A",
-        "secondary": "#E01234"
+        "secondary": "#C8102E"
       },
-      "home": {
-        "abbr": "ATL",
-        "fullName": "ATLANTA HAWKS",
-        "name": "HAWKS",
-        "city": "ATLANTA",
-        "nick": "HAWKS",
-        "score": 107,
-        "quarters": [
-          28,
-          23,
-          26,
-          30
-        ],
-        "primary": "#C8102E",
-        "secondary": "#FDB927"
-      },
-      "winner": "ATL",
-      "margin": 9,
+      "winner": "BOS",
+      "margin": 14,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "ATLANTA HAWKS · JALEN JOHNSON · 23 PTS",
-        "REB LEADER · DYSON DANIELS · 10"
+        "DETROIT PISTONS · DANISS JENKINS · 22 PTS",
+        "REB LEADER · AUSAR THOMPSON · 13"
       ],
       "star": {
-        "name": "LEBRON JAMES",
-        "team": "PHI",
-        "line": "28 PTS",
-        "photo": "lebron-james.png"
+        "name": "JAYSON TATUM",
+        "team": "BOS",
+        "line": "27 PTS",
+        "photo": "jayson-tatum.png"
+      },
+      "note": "NBA CUP - QUARTERFINALS"
+    },
+    {
+      "id": "401909453",
+      "label": "FINAL",
+      "away": {
+        "abbr": "MEM",
+        "fullName": "MEMPHIS GRIZZLIES",
+        "name": "GRIZZLIES",
+        "city": "MEMPHIS",
+        "nick": "GRIZZLIES",
+        "score": 102,
+        "quarters": [
+          19,
+          32,
+          23,
+          28
+        ],
+        "primary": "#5D76A9",
+        "secondary": "#12173F"
+      },
+      "home": {
+        "abbr": "POR",
+        "fullName": "PORTLAND TRAIL BLAZERS",
+        "name": "TRAIL BLAZERS",
+        "city": "PORTLAND",
+        "nick": "TRAIL BLAZERS",
+        "score": 88,
+        "quarters": [
+          23,
+          19,
+          18,
+          28
+        ],
+        "primary": "#E03A3E",
+        "secondary": "#000000"
+      },
+      "winner": "MEM",
+      "margin": 14,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "MEMPHIS GRIZZLIES · CAM SPENCER · 24 PTS",
+        "REB LEADER · ROBERT WILLIAMS III · 10"
+      ],
+      "star": {
+        "name": "JA MORANT",
+        "team": "POR",
+        "line": "26 PTS",
+        "photo": null
       },
       "note": "NBA CUP - QUARTERFINALS"
     }
   ],
   "potn": {
-    "first": "VICTOR",
-    "last": "WEMBANYAMA",
-    "team": "SAN ANTONIO SPURS",
-    "colour": "#808080",
-    "teamAbbr": "SAS",
-    "teamPrimary": "#000000",
-    "teamSecondary": "#C4CED4",
-    "photo": "victor-wembanyama.png",
+    "first": "JAYSON",
+    "last": "TATUM",
+    "team": "BOSTON CELTICS",
+    "colour": "#80c1a4",
+    "teamAbbr": "BOS",
+    "teamPrimary": "#008348",
+    "teamSecondary": "#BA9653",
+    "photo": "jayson-tatum.png",
     "note": "NBA CUP - QUARTERFINALS",
     "stats": [
       {
         "k": "PTS",
-        "v": 40
+        "v": 27
       }
     ]
   },
   "facts": [
-    "SPURS beat MAVERICKS 129-122; VICTOR WEMBANYAMA had 40 PTS.",
-    "HAWKS beat 76ERS 107-98; LEBRON JAMES had 28 PTS."
+    "CELTICS beat PISTONS 117-103; JAYSON TATUM had 27 PTS.",
+    "GRIZZLIES beat TRAIL BLAZERS 102-88; JA MORANT had 26 PTS."
   ]
 }
