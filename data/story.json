@@ -1,37 +1,44 @@
 {
-  "etDate": "2026-12-05",
-  "type": "comeback",
-  "player": { "name": "Jayson Tatum", "team": "BOS" },
-  "hook": { "line1": "JAYSON TATUM", "line2": "CELTICS FLIP THE GAME", "tag": "THIRD QUARTER TAKEOVER" },
-  "caption": "Jayson Tatum had 27 points, 6 rebounds and 6 assists as the Boston Celtics erased a 10-point deficit with a huge third quarter and beat the Detroit Pistons 117-103 to reach the NBA Cup semifinals.",
-  "storyLine": "CELTICS FLIP THE SCRIPT",
+  "etDate": "2026-12-06",
+  "type": "milestone",
+  "player": { "name": "Anthony Davis", "team": "WAS" },
+  "hook": { "line1": "ANTHONY DAVIS", "line2": "37 PTS · 16 REB · MSG UPSET", "tag": "PASSES MOSES MALONE" },
+  "caption": "Anthony Davis had 37 points and 16 rebounds as the Washington Wizards beat the defending champion New York Knicks 115-112, snapping a 12-game skid against New York. It was Davis's 90th career game with 35+ points and 10+ rebounds, passing Moses Malone for ninth all-time.",
+  "storyLine": "ANTHONY DAVIS STUNS MSG",
   "beats": [
     {
       "kind": "text",
-      "text": "BOSTON TRAILED",
-      "caption": "The Boston Celtics fell behind the Detroit Pistons by 10 in the NBA Cup quarterfinals."
+      "text": "KNICKS LOSE AT HOME",
+      "caption": "The Washington Wizards walked into Madison Square Garden and upset the defending champion New York Knicks."
     },
     {
       "kind": "stat",
-      "value": "27",
-      "label": "JAYSON TATUM POINTS",
-      "caption": "Jayson Tatum scored 27 points with 6 rebounds and 6 assists, adjusting to every Detroit Pistons look."
+      "value": "37",
+      "label": "ANTHONY DAVIS POINTS",
+      "caption": "Anthony Davis scored 37 points, 25 of them in the first half, and added 16 rebounds."
+    },
+    {
+      "kind": "stat",
+      "value": "90th",
+      "label": "35-POINT, 10-REBOUND GAMES",
+      "caption": "It was Anthony Davis's 90th game with 35+ points and 10+ rebounds, passing Moses Malone for ninth in NBA history."
     },
     {
       "kind": "quarters",
-      "gameId": "401909452",
-      "caption": "The Boston Celtics outscored the Detroit Pistons 38-23 in the third quarter to take control."
+      "gameId": "401937099",
+      "caption": "The Washington Wizards led all night and held off Jalen Brunson's 37-point push in the fourth quarter."
     },
     {
       "kind": "payoff",
-      "text": "CELTICS WIN 117-103",
-      "caption": "The Boston Celtics advance to play the Atlanta Hawks in the NBA Cup semifinals on Tuesday."
+      "text": "WIZARDS WIN 115-112",
+      "caption": "The Wizards earned their first win under interim coach Adam Caporn and handed the New York Knicks a fifth straight loss."
     }
   ],
   "sources": [
-    { "claim": "Celtics overcame a 10-point deficit with a strong second half to beat the Pistons 117-103", "url": "https://www.centraloregondaily.com/sports/nba-cup-winners-losers-jayson-tatum-celtics-beat-pistons-to-reach-semifinals/article_bd060639-c580-55a1-b44a-1a8fef0b0cb0.html" },
-    { "claim": "Jayson Tatum finished with 27 points, 6 rebounds and 6 assists and adjusted to Detroit's defensive looks", "url": "https://www.centraloregondaily.com/sports/nba-cup-winners-losers-jayson-tatum-celtics-beat-pistons-to-reach-semifinals/article_bd060639-c580-55a1-b44a-1a8fef0b0cb0.html" },
-    { "claim": "Boston erupted in the third quarter, outscoring Detroit by 15, and led 66-44 in second-half scoring", "url": "https://www.centraloregondaily.com/sports/nba-cup-winners-losers-jayson-tatum-celtics-beat-pistons-to-reach-semifinals/article_bd060639-c580-55a1-b44a-1a8fef0b0cb0.html" },
-    { "claim": "Celtics beat Pistons 117-103 and play the Atlanta Hawks in the semifinals Tuesday", "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates" }
+    { "claim": "Anthony Davis had 37 points and 16 rebounds as the Wizards beat the Knicks 115-112, their first win under interim coach Adam Caporn, extending the Knicks' losing streak to five", "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss" },
+    { "claim": "Davis scored 25 points in the first half; Wizards ended a 12-game losing streak against the Knicks", "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss" },
+    { "claim": "90th career game with 35+ points and 10+ rebounds, breaking a tie with Moses Malone for ninth most in NBA history", "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss" },
+    { "claim": "Wizards led 87-83 after three and 95-83 early in the fourth; Jalen Brunson scored 37 for the Knicks and eight straight in the comeback push", "url": "https://www.espn.com/nba/story/_/id/50710141/wiz-get-caporn-first-win-hand-knicks-5th-straight-loss" },
+    { "claim": "Quarter scores WAS 29-26-32-28, NYK 25-31-27-29", "url": "https://www.espn.com/nba/recap?gameId=401937099" }
   ]
 }
