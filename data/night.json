@@ -1,7 +1,7 @@
 {
-  "status": "no-games",
-  "etDate": "2026-12-09",
-  "dateLabel": "WEDNESDAY · DECEMBER 9",
-  "pendingGames": 0,
+  "status": "incomplete",
+  "etDate": "2026-12-10",
+  "dateLabel": "THURSDAY · DECEMBER 10",
+  "pendingGames": 13,
   "games": []
 }
