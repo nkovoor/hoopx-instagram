@@ -1,91 +1,358 @@
 {
   "status": "incomplete",
-  "etDate": "2026-12-13",
-  "dateLabel": "SUNDAY · DECEMBER 13",
+  "etDate": "2026-12-14",
+  "dateLabel": "MONDAY · DECEMBER 14",
   "seasonType": 2,
   "mode": "hype",
-  "flags": [],
+  "flags": [
+    "thriller",
+    "blowout"
+  ],
   "pendingGames": 5,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
-    "line1": "TATUM",
-    "line2": "36 PTS · 11 AST",
-    "sub": "1 GAMES · 1 FINALS"
+    "line1": "RANDLE",
+    "line2": "25 PTS · 11 REB",
+    "sub": "DECIDED BY 2"
   },
   "games": [
     {
-      "id": "401910098",
+      "id": "401910105",
       "label": "FINAL",
       "away": {
-        "abbr": "BOS",
-        "fullName": "BOSTON CELTICS",
-        "name": "CELTICS",
-        "city": "BOSTON",
-        "nick": "CELTICS",
-        "score": 115,
-        "quarters": [
-          23,
-          24,
-          44,
-          24
-        ],
-        "primary": "#008348",
-        "secondary": "#BA9653"
-      },
-      "home": {
         "abbr": "BKN",
         "fullName": "BROOKLYN NETS",
         "name": "NETS",
         "city": "BROOKLYN",
         "nick": "NETS",
-        "score": 105,
+        "score": 108,
         "quarters": [
-          29,
-          26,
           22,
-          28
+          30,
+          25,
+          31
         ],
         "primary": "#000000",
         "secondary": "#FFFFFF"
       },
+      "home": {
+        "abbr": "DET",
+        "fullName": "DETROIT PISTONS",
+        "name": "PISTONS",
+        "city": "DETROIT",
+        "nick": "PISTONS",
+        "score": 106,
+        "quarters": [
+          28,
+          24,
+          29,
+          25
+        ],
+        "primary": "#1D428A",
+        "secondary": "#C8102E"
+      },
+      "winner": "BKN",
+      "margin": 2,
+      "overtime": 0,
+      "tags": [
+        "thriller"
+      ],
+      "leaders": [
+        "DETROIT PISTONS · DANISS JENKINS · 21 PTS"
+      ],
+      "star": {
+        "name": "JULIUS RANDLE",
+        "team": "BKN",
+        "line": "25 PTS · 11 REB",
+        "photo": null
+      },
+      "note": "DECIDED BY 2"
+    },
+    {
+      "id": "401910106",
+      "label": "FINAL",
+      "away": {
+        "abbr": "PHI",
+        "fullName": "PHILADELPHIA 76ERS",
+        "name": "76ERS",
+        "city": "PHILADELPHIA",
+        "nick": "76ERS",
+        "score": 101,
+        "quarters": [
+          29,
+          23,
+          23,
+          26
+        ],
+        "primary": "#1D428A",
+        "secondary": "#E01234"
+      },
+      "home": {
+        "abbr": "ORL",
+        "fullName": "ORLANDO MAGIC",
+        "name": "MAGIC",
+        "city": "ORLANDO",
+        "nick": "MAGIC",
+        "score": 133,
+        "quarters": [
+          34,
+          34,
+          33,
+          32
+        ],
+        "primary": "#0150B5",
+        "secondary": "#9CA0A3"
+      },
+      "winner": "ORL",
+      "margin": 32,
+      "overtime": 0,
+      "tags": [
+        "blowout"
+      ],
+      "leaders": [
+        "PHILADELPHIA 76ERS · JOEL EMBIID · 26 PTS"
+      ],
+      "star": {
+        "name": "JALEN SUGGS",
+        "team": "ORL",
+        "line": "26 PTS · 10 REB",
+        "photo": null
+      },
+      "note": "32-POINT BLOWOUT"
+    },
+    {
+      "id": "401910107",
+      "label": "FINAL",
+      "away": {
+        "abbr": "WAS",
+        "fullName": "WASHINGTON WIZARDS",
+        "name": "WIZARDS",
+        "city": "WASHINGTON",
+        "nick": "WIZARDS",
+        "score": 103,
+        "quarters": [
+          22,
+          25,
+          29,
+          27
+        ],
+        "primary": "#E31837",
+        "secondary": "#002B5C"
+      },
+      "home": {
+        "abbr": "BOS",
+        "fullName": "BOSTON CELTICS",
+        "name": "CELTICS",
+        "city": "BOSTON",
+        "nick": "CELTICS",
+        "score": 134,
+        "quarters": [
+          40,
+          31,
+          33,
+          30
+        ],
+        "primary": "#008348",
+        "secondary": "#BA9653"
+      },
       "winner": "BOS",
-      "margin": 10,
+      "margin": 31,
+      "overtime": 0,
+      "tags": [
+        "blowout"
+      ],
+      "leaders": [
+        "WASHINGTON WIZARDS · ANTHONY DAVIS · 25 PTS"
+      ],
+      "star": {
+        "name": "BAYLOR SCHEIERMAN",
+        "team": "BOS",
+        "line": "25 PTS · 14 REB",
+        "photo": null
+      },
+      "note": "31-POINT BLOWOUT"
+    },
+    {
+      "id": "401910109",
+      "label": "FINAL",
+      "away": {
+        "abbr": "MIL",
+        "fullName": "MILWAUKEE BUCKS",
+        "name": "BUCKS",
+        "city": "MILWAUKEE",
+        "nick": "BUCKS",
+        "score": 104,
+        "quarters": [
+          26,
+          26,
+          24,
+          28
+        ],
+        "primary": "#00471B",
+        "secondary": "#EEE1C6"
+      },
+      "home": {
+        "abbr": "DAL",
+        "fullName": "DALLAS MAVERICKS",
+        "name": "MAVERICKS",
+        "city": "DALLAS",
+        "nick": "MAVERICKS",
+        "score": 119,
+        "quarters": [
+          20,
+          28,
+          40,
+          31
+        ],
+        "primary": "#0064B1",
+        "secondary": "#BBC4CA"
+      },
+      "winner": "DAL",
+      "margin": 15,
       "overtime": 0,
       "tags": [],
       "leaders": [
-        "BROOKLYN NETS · JULIUS RANDLE · 26 PTS"
+        "MILWAUKEE BUCKS · RYAN ROLLINS · 24 PTS",
+        "REB LEADER · DANIEL GAFFORD · 11"
       ],
       "star": {
-        "name": "JAYSON TATUM",
-        "team": "BOS",
-        "line": "36 PTS · 11 AST",
-        "photo": "jayson-tatum.png"
+        "name": "COOPER FLAGG",
+        "team": "DAL",
+        "line": "35 PTS · 11 AST",
+        "photo": "cooper-flagg.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910108",
+      "label": "FINAL",
+      "away": {
+        "abbr": "MIA",
+        "fullName": "MIAMI HEAT",
+        "name": "HEAT",
+        "city": "MIAMI",
+        "nick": "HEAT",
+        "score": 125,
+        "quarters": [
+          27,
+          47,
+          28,
+          23
+        ],
+        "primary": "#98002E",
+        "secondary": "#000000"
+      },
+      "home": {
+        "abbr": "CHI",
+        "fullName": "CHICAGO BULLS",
+        "name": "BULLS",
+        "city": "CHICAGO",
+        "nick": "BULLS",
+        "score": 120,
+        "quarters": [
+          33,
+          24,
+          34,
+          29
+        ],
+        "primary": "#CE1141",
+        "secondary": "#000000"
+      },
+      "winner": "MIA",
+      "margin": 5,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "MIAMI HEAT · BAM ADEBAYO · 30 PTS",
+        "REB LEADER · GIANNIS ANTETOKOUNMPO · 14"
+      ],
+      "star": {
+        "name": "NORMAN POWELL",
+        "team": "CHI",
+        "line": "34 PTS",
+        "photo": "norman-powell.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910104",
+      "label": "FINAL",
+      "away": {
+        "abbr": "TOR",
+        "fullName": "TORONTO RAPTORS",
+        "name": "RAPTORS",
+        "city": "TORONTO",
+        "nick": "RAPTORS",
+        "score": 99,
+        "quarters": [
+          28,
+          21,
+          29,
+          21
+        ],
+        "primary": "#D91244",
+        "secondary": "#000000"
+      },
+      "home": {
+        "abbr": "CHA",
+        "fullName": "CHARLOTTE HORNETS",
+        "name": "HORNETS",
+        "city": "CHARLOTTE",
+        "nick": "HORNETS",
+        "score": 110,
+        "quarters": [
+          23,
+          30,
+          29,
+          28
+        ],
+        "primary": "#008CA8",
+        "secondary": "#1D1060"
+      },
+      "winner": "CHA",
+      "margin": 11,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "CHARLOTTE HORNETS · BRANDON MILLER · 23 PTS",
+        "REB LEADER · MOUSSA DIABATE · 16"
+      ],
+      "star": {
+        "name": "SCOTTIE BARNES",
+        "team": "TOR",
+        "line": "29 PTS · 6 AST",
+        "photo": "scottie-barnes.png"
       },
       "note": ""
     }
   ],
   "potn": {
-    "first": "JAYSON",
-    "last": "TATUM",
-    "team": "BOSTON CELTICS",
-    "colour": "#80c1a4",
-    "teamAbbr": "BOS",
-    "teamPrimary": "#008348",
-    "teamSecondary": "#BA9653",
-    "photo": "jayson-tatum.png",
-    "note": "BOSTON CELTICS WIN 115-105",
+    "first": "JULIUS",
+    "last": "RANDLE",
+    "team": "BROOKLYN NETS",
+    "colour": "#808080",
+    "teamAbbr": "BKN",
+    "teamPrimary": "#000000",
+    "teamSecondary": "#FFFFFF",
+    "photo": null,
+    "note": "DECIDED BY 2",
     "stats": [
       {
         "k": "PTS",
-        "v": 36
+        "v": 25
       },
       {
-        "k": "AST",
+        "k": "REB",
         "v": 11
       }
     ]
   },
   "facts": [
-    "CELTICS beat NETS 115-105; JAYSON TATUM had 36 PTS · 11 AST."
+    "NETS beat PISTONS 108-106; JULIUS RANDLE had 25 PTS · 11 REB.",
+    "MAGIC beat 76ERS 133-101; JALEN SUGGS had 26 PTS · 10 REB.",
+    "CELTICS beat WIZARDS 134-103; BAYLOR SCHEIERMAN had 25 PTS · 14 REB.",
+    "MAVERICKS beat BUCKS 119-104; COOPER FLAGG had 35 PTS · 11 AST.",
+    "HEAT beat BULLS 125-120; NORMAN POWELL had 34 PTS.",
+    "HORNETS beat RAPTORS 110-99; SCOTTIE BARNES had 29 PTS · 6 AST."
   ]
 }
