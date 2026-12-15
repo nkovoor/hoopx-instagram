@@ -5,17 +5,70 @@
   "seasonType": 2,
   "mode": "hype",
   "flags": [
+    "40-plus",
     "thriller",
     "blowout"
   ],
-  "pendingGames": 5,
+  "pendingGames": 3,
   "hook": {
     "kicker": "LAST NIGHT IN THE NBA",
-    "line1": "RANDLE",
-    "line2": "25 PTS · 11 REB",
-    "sub": "DECIDED BY 2"
+    "line1": "COWARD",
+    "line2": "44 PTS",
+    "sub": "8 GAMES · 8 FINALS"
   },
   "games": [
+    {
+      "id": "401910110",
+      "label": "FINAL",
+      "away": {
+        "abbr": "GSW",
+        "fullName": "GOLDEN STATE WARRIORS",
+        "name": "WARRIORS",
+        "city": "GOLDEN STATE",
+        "nick": "WARRIORS",
+        "score": 129,
+        "quarters": [
+          34,
+          29,
+          35,
+          31
+        ],
+        "primary": "#1D428A",
+        "secondary": "#FDB927"
+      },
+      "home": {
+        "abbr": "MEM",
+        "fullName": "MEMPHIS GRIZZLIES",
+        "name": "GRIZZLIES",
+        "city": "MEMPHIS",
+        "nick": "GRIZZLIES",
+        "score": 135,
+        "quarters": [
+          43,
+          24,
+          34,
+          34
+        ],
+        "primary": "#5D76A9",
+        "secondary": "#12173F"
+      },
+      "winner": "MEM",
+      "margin": 6,
+      "overtime": 0,
+      "tags": [
+        "40-plus"
+      ],
+      "leaders": [
+        "GOLDEN STATE WARRIORS · STEPHEN CURRY · 40 PTS"
+      ],
+      "star": {
+        "name": "CEDRIC COWARD",
+        "team": "MEM",
+        "line": "44 PTS",
+        "photo": null
+      },
+      "note": ""
+    },
     {
       "id": "401910105",
       "label": "FINAL",
@@ -264,13 +317,64 @@
       "tags": [],
       "leaders": [
         "MIAMI HEAT · BAM ADEBAYO · 30 PTS",
-        "REB LEADER · GIANNIS ANTETOKOUNMPO · 14"
+        "REB LEADER · GIANNIS ANTETOKOUNMPO · 13"
       ],
       "star": {
         "name": "NORMAN POWELL",
         "team": "CHI",
         "line": "34 PTS",
         "photo": "norman-powell.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910111",
+      "label": "FINAL",
+      "away": {
+        "abbr": "NYK",
+        "fullName": "NEW YORK KNICKS",
+        "name": "KNICKS",
+        "city": "NEW YORK",
+        "nick": "KNICKS",
+        "score": 113,
+        "quarters": [
+          31,
+          24,
+          37,
+          21
+        ],
+        "primary": "#1D428A",
+        "secondary": "#F58426"
+      },
+      "home": {
+        "abbr": "HOU",
+        "fullName": "HOUSTON ROCKETS",
+        "name": "ROCKETS",
+        "city": "HOUSTON",
+        "nick": "ROCKETS",
+        "score": 107,
+        "quarters": [
+          24,
+          32,
+          23,
+          28
+        ],
+        "primary": "#CE0E2D",
+        "secondary": "#000000"
+      },
+      "winner": "NYK",
+      "margin": 6,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "HOUSTON ROCKETS · KEVIN DURANT · 27 PTS",
+        "REB LEADER · AMEN THOMPSON · 17"
+      ],
+      "star": {
+        "name": "MIKAL BRIDGES",
+        "team": "NYK",
+        "line": "30 PTS",
+        "photo": null
       },
       "note": ""
     },
@@ -327,32 +431,30 @@
     }
   ],
   "potn": {
-    "first": "JULIUS",
-    "last": "RANDLE",
-    "team": "BROOKLYN NETS",
-    "colour": "#808080",
-    "teamAbbr": "BKN",
-    "teamPrimary": "#000000",
-    "teamSecondary": "#FFFFFF",
+    "first": "CEDRIC",
+    "last": "COWARD",
+    "team": "MEMPHIS GRIZZLIES",
+    "colour": "#5d76a9",
+    "teamAbbr": "MEM",
+    "teamPrimary": "#5D76A9",
+    "teamSecondary": "#12173F",
     "photo": null,
-    "note": "DECIDED BY 2",
+    "note": "MEMPHIS GRIZZLIES WIN 135-129",
     "stats": [
       {
         "k": "PTS",
-        "v": 25
-      },
-      {
-        "k": "REB",
-        "v": 11
+        "v": 44
       }
     ]
   },
   "facts": [
+    "GRIZZLIES beat WARRIORS 135-129; CEDRIC COWARD had 44 PTS.",
     "NETS beat PISTONS 108-106; JULIUS RANDLE had 25 PTS · 11 REB.",
     "MAGIC beat 76ERS 133-101; JALEN SUGGS had 26 PTS · 10 REB.",
     "CELTICS beat WIZARDS 134-103; BAYLOR SCHEIERMAN had 25 PTS · 14 REB.",
     "MAVERICKS beat BUCKS 119-104; COOPER FLAGG had 35 PTS · 11 AST.",
     "HEAT beat BULLS 125-120; NORMAN POWELL had 34 PTS.",
+    "KNICKS beat ROCKETS 113-107; MIKAL BRIDGES had 30 PTS.",
     "HORNETS beat RAPTORS 110-99; SCOTTIE BARNES had 29 PTS · 6 AST."
   ]
 }
