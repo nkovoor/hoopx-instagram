@@ -1,7 +1,143 @@
 {
-  "status": "incomplete",
+  "status": "ok",
   "etDate": "2026-12-15",
   "dateLabel": "TUESDAY · DECEMBER 15",
-  "pendingGames": 2,
-  "games": []
+  "seasonType": 2,
+  "mode": "hype",
+  "flags": [],
+  "pendingGames": 0,
+  "hook": {
+    "kicker": "LAST NIGHT IN THE NBA",
+    "line1": "WEMBANYAMA",
+    "line2": "39 PTS · 12 REB",
+    "sub": "2 GAMES · 2 FINALS"
+  },
+  "games": [
+    {
+      "id": "401910115",
+      "label": "FINAL",
+      "away": {
+        "abbr": "SAS",
+        "fullName": "SAN ANTONIO SPURS",
+        "name": "SPURS",
+        "city": "SAN ANTONIO",
+        "nick": "SPURS",
+        "score": 117,
+        "quarters": [
+          34,
+          31,
+          24,
+          28
+        ],
+        "primary": "#000000",
+        "secondary": "#C4CED4"
+      },
+      "home": {
+        "abbr": "CLE",
+        "fullName": "CLEVELAND CAVALIERS",
+        "name": "CAVALIERS",
+        "city": "CLEVELAND",
+        "nick": "CAVALIERS",
+        "score": 113,
+        "quarters": [
+          34,
+          25,
+          28,
+          26
+        ],
+        "primary": "#860038",
+        "secondary": "#BC945C"
+      },
+      "winner": "SAS",
+      "margin": 4,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "CLEVELAND CAVALIERS · JAMES HARDEN · 24 PTS",
+        "REB LEADER · JARRETT ALLEN · 12"
+      ],
+      "star": {
+        "name": "VICTOR WEMBANYAMA",
+        "team": "SAS",
+        "line": "39 PTS · 12 REB",
+        "photo": "victor-wembanyama.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401910116",
+      "label": "FINAL",
+      "away": {
+        "abbr": "DEN",
+        "fullName": "DENVER NUGGETS",
+        "name": "NUGGETS",
+        "city": "DENVER",
+        "nick": "NUGGETS",
+        "score": 120,
+        "quarters": [
+          24,
+          32,
+          34,
+          30
+        ],
+        "primary": "#0E2240",
+        "secondary": "#FEC524"
+      },
+      "home": {
+        "abbr": "POR",
+        "fullName": "PORTLAND TRAIL BLAZERS",
+        "name": "TRAIL BLAZERS",
+        "city": "PORTLAND",
+        "nick": "TRAIL BLAZERS",
+        "score": 111,
+        "quarters": [
+          26,
+          19,
+          28,
+          38
+        ],
+        "primary": "#E03A3E",
+        "secondary": "#000000"
+      },
+      "winner": "DEN",
+      "margin": 9,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "PORTLAND TRAIL BLAZERS · DENI AVDIJA · 25 PTS"
+      ],
+      "star": {
+        "name": "NIKOLA JOKIC",
+        "team": "DEN",
+        "line": "30 PTS · 6 AST",
+        "photo": null
+      },
+      "note": ""
+    }
+  ],
+  "potn": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAN ANTONIO SPURS",
+    "colour": "#808080",
+    "teamAbbr": "SAS",
+    "teamPrimary": "#000000",
+    "teamSecondary": "#C4CED4",
+    "photo": "victor-wembanyama.png",
+    "note": "SAN ANTONIO SPURS WIN 117-113",
+    "stats": [
+      {
+        "k": "PTS",
+        "v": 39
+      },
+      {
+        "k": "REB",
+        "v": 12
+      }
+    ]
+  },
+  "facts": [
+    "SPURS beat CAVALIERS 117-113; VICTOR WEMBANYAMA had 39 PTS · 12 REB.",
+    "NUGGETS beat TRAIL BLAZERS 120-111; NIKOLA JOKIC had 30 PTS · 6 AST."
+  ]
 }
