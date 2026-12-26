@@ -1,7 +1,307 @@
 {
-  "status": "no-games",
-  "etDate": "2026-12-24",
-  "dateLabel": "THURSDAY · DECEMBER 24",
+  "status": "ok",
+  "etDate": "2026-12-25",
+  "dateLabel": "FRIDAY · DECEMBER 25",
+  "seasonType": 2,
+  "mode": "hype",
+  "flags": [
+    "thriller",
+    "40-plus",
+    "blowout"
+  ],
   "pendingGames": 0,
-  "games": []
+  "hook": {
+    "kicker": "LAST NIGHT IN THE NBA",
+    "line1": "WEMBANYAMA",
+    "line2": "41 PTS · 13 REB",
+    "sub": "DECIDED BY 2"
+  },
+  "games": [
+    {
+      "id": "401909097",
+      "label": "FINAL",
+      "away": {
+        "abbr": "SAS",
+        "fullName": "SAN ANTONIO SPURS",
+        "name": "SPURS",
+        "city": "SAN ANTONIO",
+        "nick": "SPURS",
+        "score": 93,
+        "quarters": [
+          21,
+          33,
+          14,
+          25
+        ],
+        "primary": "#000000",
+        "secondary": "#C4CED4"
+      },
+      "home": {
+        "abbr": "NYK",
+        "fullName": "NEW YORK KNICKS",
+        "name": "KNICKS",
+        "city": "NEW YORK",
+        "nick": "KNICKS",
+        "score": 91,
+        "quarters": [
+          18,
+          24,
+          19,
+          30
+        ],
+        "primary": "#1D428A",
+        "secondary": "#F58426"
+      },
+      "winner": "SAS",
+      "margin": 2,
+      "overtime": 0,
+      "tags": [
+        "thriller",
+        "40-plus"
+      ],
+      "leaders": [
+        "NEW YORK KNICKS · JALEN BRUNSON · 32 PTS"
+      ],
+      "star": {
+        "name": "VICTOR WEMBANYAMA",
+        "team": "SAS",
+        "line": "41 PTS · 13 REB",
+        "photo": "victor-wembanyama.png"
+      },
+      "note": "DECIDED BY 2"
+    },
+    {
+      "id": "401909098",
+      "label": "FINAL",
+      "away": {
+        "abbr": "MIA",
+        "fullName": "MIAMI HEAT",
+        "name": "HEAT",
+        "city": "MIAMI",
+        "nick": "HEAT",
+        "score": 85,
+        "quarters": [
+          24,
+          17,
+          18,
+          26
+        ],
+        "primary": "#98002E",
+        "secondary": "#000000"
+      },
+      "home": {
+        "abbr": "BOS",
+        "fullName": "BOSTON CELTICS",
+        "name": "CELTICS",
+        "city": "BOSTON",
+        "nick": "CELTICS",
+        "score": 131,
+        "quarters": [
+          33,
+          27,
+          33,
+          38
+        ],
+        "primary": "#008348",
+        "secondary": "#BA9653"
+      },
+      "winner": "BOS",
+      "margin": 46,
+      "overtime": 0,
+      "tags": [
+        "blowout"
+      ],
+      "leaders": [
+        "MIAMI HEAT · GIANNIS ANTETOKOUNMPO · 21 PTS"
+      ],
+      "star": {
+        "name": "JAYSON TATUM",
+        "team": "BOS",
+        "line": "30 PTS · 9 AST",
+        "photo": "jayson-tatum.png"
+      },
+      "note": "46-POINT BLOWOUT"
+    },
+    {
+      "id": "401909100",
+      "label": "FINAL",
+      "away": {
+        "abbr": "OKC",
+        "fullName": "OKLAHOMA CITY THUNDER",
+        "name": "THUNDER",
+        "city": "OKLAHOMA CITY",
+        "nick": "THUNDER",
+        "score": 114,
+        "quarters": [
+          26,
+          26,
+          28,
+          34
+        ],
+        "primary": "#007AC1",
+        "secondary": "#EF3B24"
+      },
+      "home": {
+        "abbr": "MIN",
+        "fullName": "MINNESOTA TIMBERWOLVES",
+        "name": "TIMBERWOLVES",
+        "city": "MINNESOTA",
+        "nick": "TIMBERWOLVES",
+        "score": 107,
+        "quarters": [
+          35,
+          21,
+          22,
+          29
+        ],
+        "primary": "#266092",
+        "secondary": "#79BC43"
+      },
+      "winner": "OKC",
+      "margin": 7,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "MINNESOTA TIMBERWOLVES · JADEN MCDANIELS · 22 PTS",
+        "REB LEADER · RUDY GOBERT · 13"
+      ],
+      "star": {
+        "name": "SHAI GILGEOUS-ALEXANDER",
+        "team": "OKC",
+        "line": "38 PTS · 7 AST",
+        "photo": "shai-gilgeous-alexander.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401909099",
+      "label": "FINAL",
+      "away": {
+        "abbr": "PHI",
+        "fullName": "PHILADELPHIA 76ERS",
+        "name": "76ERS",
+        "city": "PHILADELPHIA",
+        "nick": "76ERS",
+        "score": 126,
+        "quarters": [
+          26,
+          37,
+          32,
+          31
+        ],
+        "primary": "#1D428A",
+        "secondary": "#E01234"
+      },
+      "home": {
+        "abbr": "LAL",
+        "fullName": "LOS ANGELES LAKERS",
+        "name": "LAKERS",
+        "city": "LOS ANGELES",
+        "nick": "LAKERS",
+        "score": 104,
+        "quarters": [
+          39,
+          22,
+          27,
+          16
+        ],
+        "primary": "#552583",
+        "secondary": "#FDB927"
+      },
+      "winner": "PHI",
+      "margin": 22,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "LOS ANGELES LAKERS · AUSTIN REAVES · 25 PTS",
+        "REB LEADER · WALKER KESSLER · 15"
+      ],
+      "star": {
+        "name": "TYRESE MAXEY",
+        "team": "PHI",
+        "line": "29 PTS",
+        "photo": "tyrese-maxey.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401909101",
+      "label": "FINAL",
+      "away": {
+        "abbr": "DEN",
+        "fullName": "DENVER NUGGETS",
+        "name": "NUGGETS",
+        "city": "DENVER",
+        "nick": "NUGGETS",
+        "score": 116,
+        "quarters": [
+          24,
+          31,
+          37,
+          24
+        ],
+        "primary": "#0E2240",
+        "secondary": "#FEC524"
+      },
+      "home": {
+        "abbr": "GSW",
+        "fullName": "GOLDEN STATE WARRIORS",
+        "name": "WARRIORS",
+        "city": "GOLDEN STATE",
+        "nick": "WARRIORS",
+        "score": 108,
+        "quarters": [
+          30,
+          29,
+          25,
+          24
+        ],
+        "primary": "#1D428A",
+        "secondary": "#FDB927"
+      },
+      "winner": "DEN",
+      "margin": 8,
+      "overtime": 0,
+      "tags": [],
+      "leaders": [
+        "GOLDEN STATE WARRIORS · STEPHEN CURRY · 23 PTS",
+        "REB LEADER · NIKOLA JOKIC · 14"
+      ],
+      "star": {
+        "name": "JAMAL MURRAY",
+        "team": "DEN",
+        "line": "27 PTS",
+        "photo": "jamal-murray.png"
+      },
+      "note": ""
+    }
+  ],
+  "potn": {
+    "first": "VICTOR",
+    "last": "WEMBANYAMA",
+    "team": "SAN ANTONIO SPURS",
+    "colour": "#808080",
+    "teamAbbr": "SAS",
+    "teamPrimary": "#000000",
+    "teamSecondary": "#C4CED4",
+    "photo": "victor-wembanyama.png",
+    "note": "DECIDED BY 2",
+    "stats": [
+      {
+        "k": "PTS",
+        "v": 41
+      },
+      {
+        "k": "REB",
+        "v": 13
+      }
+    ]
+  },
+  "facts": [
+    "SPURS beat KNICKS 93-91; VICTOR WEMBANYAMA had 41 PTS · 13 REB.",
+    "CELTICS beat HEAT 131-85; JAYSON TATUM had 30 PTS · 9 AST.",
+    "THUNDER beat TIMBERWOLVES 114-107; SHAI GILGEOUS-ALEXANDER had 38 PTS · 7 AST.",
+    "76ERS beat LAKERS 126-104; TYRESE MAXEY had 29 PTS.",
+    "NUGGETS beat WARRIORS 116-108; JAMAL MURRAY had 27 PTS."
+  ]
 }
